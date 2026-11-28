@@ -1,8 +1,8 @@
 {
   "schema_version": "1.4",
-  "generated_at_utc": "2026-11-03T14:20:52+00:00",
-  "forecast_run_id": "20261103T142007Z-8b0adfd8",
-  "forecast_issue_time": "2026-11-03T14:20:07+00:00",
+  "generated_at_utc": "2026-11-28T14:21:08+00:00",
+  "forecast_run_id": "20261128T142031Z-a3de1b5e",
+  "forecast_issue_time": "2026-11-28T14:20:31+00:00",
   "issue_slot": "afternoon",
   "issue_slot_source": "explicit",
   "model": {
@@ -13,158 +13,218 @@
   "shadow_comparison": {
     "schema_version": "1.0",
     "status": "collecting",
-    "generated_at_utc": "2026-11-03T14:20:52.256384+00:00",
+    "generated_at_utc": "2026-11-28T14:21:08.184292+00:00",
     "automatic_promotion": false,
     "overall": {
-      "n": 1059,
-      "unique_target_hours": 159,
-      "forecast_runs": 13,
-      "champion_mae_eur_mwh": 78.0205,
-      "challenger_mae_eur_mwh": 77.9715,
-      "champion_rmse_eur_mwh": 118.2473,
-      "challenger_rmse_eur_mwh": 118.8133,
-      "champion_bias_eur_mwh": -39.5167,
-      "challenger_bias_eur_mwh": -41.885,
-      "mae_skill_pct": 0.063
+      "n": 13753,
+      "unique_target_hours": 759,
+      "forecast_runs": 63,
+      "champion_mae_eur_mwh": 70.2687,
+      "challenger_mae_eur_mwh": 69.1778,
+      "champion_rmse_eur_mwh": 97.0968,
+      "challenger_rmse_eur_mwh": 95.6285,
+      "champion_bias_eur_mwh": -20.7573,
+      "challenger_bias_eur_mwh": -20.1789,
+      "mae_skill_pct": 1.553
     },
     "by_horizon": {
       "1": {
-        "n": 153,
-        "unique_target_hours": 153,
-        "forecast_runs": 7,
-        "champion_mae_eur_mwh": 60.3694,
-        "challenger_mae_eur_mwh": 58.2014,
-        "champion_rmse_eur_mwh": 102.2349,
-        "challenger_rmse_eur_mwh": 100.7236,
-        "champion_bias_eur_mwh": -29.9874,
-        "challenger_bias_eur_mwh": -29.9876,
-        "mae_skill_pct": 3.591
+        "n": 728,
+        "unique_target_hours": 728,
+        "forecast_runs": 32,
+        "champion_mae_eur_mwh": 51.7329,
+        "challenger_mae_eur_mwh": 51.2382,
+        "champion_rmse_eur_mwh": 80.6434,
+        "challenger_rmse_eur_mwh": 80.4971,
+        "champion_bias_eur_mwh": -24.3407,
+        "challenger_bias_eur_mwh": -23.2067,
+        "mae_skill_pct": 0.956
+      },
+      "10": {
+        "n": 1088,
+        "unique_target_hours": 544,
+        "forecast_runs": 46,
+        "champion_mae_eur_mwh": 69.577,
+        "challenger_mae_eur_mwh": 69.5427,
+        "champion_rmse_eur_mwh": 92.5611,
+        "challenger_rmse_eur_mwh": 92.2385,
+        "champion_bias_eur_mwh": -23.9794,
+        "challenger_bias_eur_mwh": -23.8959,
+        "mae_skill_pct": 0.049
+      },
+      "11": {
+        "n": 1040,
+        "unique_target_hours": 520,
+        "forecast_runs": 44,
+        "champion_mae_eur_mwh": 75.1856,
+        "challenger_mae_eur_mwh": 75.1535,
+        "champion_rmse_eur_mwh": 100.0963,
+        "challenger_rmse_eur_mwh": 99.8436,
+        "champion_bias_eur_mwh": -24.3947,
+        "challenger_bias_eur_mwh": -24.8073,
+        "mae_skill_pct": 0.043
+      },
+      "12": {
+        "n": 496,
+        "unique_target_hours": 496,
+        "forecast_runs": 21,
+        "champion_mae_eur_mwh": 80.7902,
+        "challenger_mae_eur_mwh": 80.2579,
+        "champion_rmse_eur_mwh": 104.7933,
+        "challenger_rmse_eur_mwh": 104.2827,
+        "champion_bias_eur_mwh": -19.4322,
+        "challenger_bias_eur_mwh": -20.8049,
+        "mae_skill_pct": 0.659
       },
       "2": {
-        "n": 266,
-        "unique_target_hours": 136,
-        "forecast_runs": 12,
-        "champion_mae_eur_mwh": 85.4636,
-        "challenger_mae_eur_mwh": 83.6701,
-        "champion_rmse_eur_mwh": 118.8517,
-        "challenger_rmse_eur_mwh": 116.9533,
-        "champion_bias_eur_mwh": -19.7076,
-        "challenger_bias_eur_mwh": -21.4372,
-        "mae_skill_pct": 2.099
+        "n": 1441,
+        "unique_target_hours": 736,
+        "forecast_runs": 62,
+        "champion_mae_eur_mwh": 66.9751,
+        "challenger_mae_eur_mwh": 66.1905,
+        "champion_rmse_eur_mwh": 92.2867,
+        "challenger_rmse_eur_mwh": 90.9154,
+        "champion_bias_eur_mwh": -10.8325,
+        "challenger_bias_eur_mwh": -10.2331,
+        "mae_skill_pct": 1.172
       },
       "3": {
-        "n": 224,
-        "unique_target_hours": 112,
-        "forecast_runs": 10,
-        "champion_mae_eur_mwh": 78.5835,
-        "challenger_mae_eur_mwh": 80.5941,
-        "champion_rmse_eur_mwh": 105.3087,
-        "challenger_rmse_eur_mwh": 106.7256,
-        "champion_bias_eur_mwh": -42.1715,
-        "challenger_bias_eur_mwh": -44.6369,
-        "mae_skill_pct": -2.559
+        "n": 1424,
+        "unique_target_hours": 712,
+        "forecast_runs": 60,
+        "champion_mae_eur_mwh": 71.0791,
+        "challenger_mae_eur_mwh": 70.6457,
+        "champion_rmse_eur_mwh": 98.1714,
+        "challenger_rmse_eur_mwh": 96.5349,
+        "champion_bias_eur_mwh": -18.4925,
+        "challenger_bias_eur_mwh": -17.3127,
+        "mae_skill_pct": 0.61
       },
       "4": {
-        "n": 176,
-        "unique_target_hours": 88,
-        "forecast_runs": 8,
-        "champion_mae_eur_mwh": 73.5932,
-        "challenger_mae_eur_mwh": 74.7132,
-        "champion_rmse_eur_mwh": 108.8332,
-        "challenger_rmse_eur_mwh": 110.611,
-        "champion_bias_eur_mwh": -37.4723,
-        "challenger_bias_eur_mwh": -41.287,
-        "mae_skill_pct": -1.522
+        "n": 1376,
+        "unique_target_hours": 688,
+        "forecast_runs": 58,
+        "champion_mae_eur_mwh": 77.0851,
+        "challenger_mae_eur_mwh": 75.5285,
+        "champion_rmse_eur_mwh": 104.2584,
+        "challenger_rmse_eur_mwh": 102.0689,
+        "champion_bias_eur_mwh": -22.1499,
+        "challenger_bias_eur_mwh": -21.1926,
+        "mae_skill_pct": 2.019
       },
       "5": {
-        "n": 128,
-        "unique_target_hours": 64,
-        "forecast_runs": 6,
-        "champion_mae_eur_mwh": 84.6476,
-        "challenger_mae_eur_mwh": 85.1744,
-        "champion_rmse_eur_mwh": 137.6907,
-        "challenger_rmse_eur_mwh": 140.038,
-        "champion_bias_eur_mwh": -58.8584,
-        "challenger_bias_eur_mwh": -62.7472,
-        "mae_skill_pct": -0.622
+        "n": 1328,
+        "unique_target_hours": 664,
+        "forecast_runs": 56,
+        "champion_mae_eur_mwh": 80.4324,
+        "challenger_mae_eur_mwh": 78.1013,
+        "champion_rmse_eur_mwh": 108.7048,
+        "challenger_rmse_eur_mwh": 106.5235,
+        "champion_bias_eur_mwh": -24.5068,
+        "challenger_bias_eur_mwh": -23.6094,
+        "mae_skill_pct": 2.898
       },
       "6": {
-        "n": 80,
-        "unique_target_hours": 40,
-        "forecast_runs": 4,
-        "champion_mae_eur_mwh": 112.1131,
-        "challenger_mae_eur_mwh": 113.6291,
-        "champion_rmse_eur_mwh": 175.036,
-        "challenger_rmse_eur_mwh": 178.2465,
-        "champion_bias_eur_mwh": -107.8362,
-        "challenger_bias_eur_mwh": -110.9795,
-        "mae_skill_pct": -1.352
+        "n": 1280,
+        "unique_target_hours": 640,
+        "forecast_runs": 54,
+        "champion_mae_eur_mwh": 78.7384,
+        "challenger_mae_eur_mwh": 76.737,
+        "champion_rmse_eur_mwh": 107.8535,
+        "challenger_rmse_eur_mwh": 105.8697,
+        "champion_bias_eur_mwh": -25.5567,
+        "challenger_bias_eur_mwh": -24.8087,
+        "mae_skill_pct": 2.542
       },
       "7": {
-        "n": 32,
-        "unique_target_hours": 16,
-        "forecast_runs": 2,
-        "champion_mae_eur_mwh": 9.213,
-        "challenger_mae_eur_mwh": 6.7328,
-        "champion_rmse_eur_mwh": 11.5403,
-        "challenger_rmse_eur_mwh": 8.3019,
-        "champion_bias_eur_mwh": 5.7622,
-        "challenger_bias_eur_mwh": 3.4184,
-        "mae_skill_pct": 26.921
+        "n": 1232,
+        "unique_target_hours": 616,
+        "forecast_runs": 52,
+        "champion_mae_eur_mwh": 64.8932,
+        "challenger_mae_eur_mwh": 62.8048,
+        "champion_rmse_eur_mwh": 92.3956,
+        "challenger_rmse_eur_mwh": 89.966,
+        "champion_bias_eur_mwh": -19.1361,
+        "challenger_bias_eur_mwh": -18.5382,
+        "mae_skill_pct": 3.218
+      },
+      "8": {
+        "n": 1184,
+        "unique_target_hours": 592,
+        "forecast_runs": 50,
+        "champion_mae_eur_mwh": 60.9803,
+        "challenger_mae_eur_mwh": 59.796,
+        "champion_rmse_eur_mwh": 85.8023,
+        "challenger_rmse_eur_mwh": 84.366,
+        "champion_bias_eur_mwh": -18.5706,
+        "challenger_bias_eur_mwh": -18.0861,
+        "mae_skill_pct": 1.942
+      },
+      "9": {
+        "n": 1136,
+        "unique_target_hours": 568,
+        "forecast_runs": 48,
+        "champion_mae_eur_mwh": 62.7061,
+        "challenger_mae_eur_mwh": 62.0135,
+        "champion_rmse_eur_mwh": 88.8491,
+        "challenger_rmse_eur_mwh": 87.5235,
+        "champion_bias_eur_mwh": -20.6119,
+        "challenger_bias_eur_mwh": -19.8826,
+        "mae_skill_pct": 1.105
       }
     },
     "by_slot": {
       "afternoon": {
-        "n": 450,
-        "unique_target_hours": 135,
-        "forecast_runs": 6,
-        "champion_mae_eur_mwh": 84.2153,
-        "challenger_mae_eur_mwh": 84.1568,
-        "champion_rmse_eur_mwh": 120.8667,
-        "challenger_rmse_eur_mwh": 121.2536,
-        "champion_bias_eur_mwh": -29.6845,
-        "challenger_bias_eur_mwh": -32.6783,
-        "mae_skill_pct": 0.069
+        "n": 6745,
+        "unique_target_hours": 735,
+        "forecast_runs": 31,
+        "champion_mae_eur_mwh": 75.1215,
+        "challenger_mae_eur_mwh": 73.8896,
+        "champion_rmse_eur_mwh": 99.5405,
+        "challenger_rmse_eur_mwh": 97.9184,
+        "champion_bias_eur_mwh": -8.3739,
+        "challenger_bias_eur_mwh": -8.7133,
+        "mae_skill_pct": 1.64
       },
       "morning": {
-        "n": 609,
-        "unique_target_hours": 159,
-        "forecast_runs": 7,
-        "champion_mae_eur_mwh": 73.443,
-        "challenger_mae_eur_mwh": 73.401,
-        "champion_rmse_eur_mwh": 116.2739,
-        "challenger_rmse_eur_mwh": 116.9773,
-        "champion_bias_eur_mwh": -46.7819,
-        "challenger_bias_eur_mwh": -48.688,
-        "mae_skill_pct": 0.057
+        "n": 7008,
+        "unique_target_hours": 759,
+        "forecast_runs": 32,
+        "champion_mae_eur_mwh": 65.5981,
+        "challenger_mae_eur_mwh": 64.6428,
+        "champion_rmse_eur_mwh": 94.6854,
+        "challenger_rmse_eur_mwh": 93.3715,
+        "champion_bias_eur_mwh": -32.6761,
+        "challenger_bias_eur_mwh": -31.2142,
+        "mae_skill_pct": 1.456
       }
     },
     "by_spec": {
       "4c667a6fcf0f65aefc686d5c973d19ac45846fc2c6f74e6dd2921525e63ce0e4": {
-        "n": 1059,
-        "unique_target_hours": 159,
-        "forecast_runs": 13,
-        "champion_mae_eur_mwh": 78.0205,
-        "challenger_mae_eur_mwh": 77.9715,
-        "champion_rmse_eur_mwh": 118.2473,
-        "challenger_rmse_eur_mwh": 118.8133,
-        "champion_bias_eur_mwh": -39.5167,
-        "challenger_bias_eur_mwh": -41.885,
-        "mae_skill_pct": 0.063
+        "n": 13753,
+        "unique_target_hours": 759,
+        "forecast_runs": 63,
+        "champion_mae_eur_mwh": 70.2687,
+        "challenger_mae_eur_mwh": 69.1778,
+        "champion_rmse_eur_mwh": 97.0968,
+        "challenger_rmse_eur_mwh": 95.6285,
+        "champion_bias_eur_mwh": -20.7573,
+        "challenger_bias_eur_mwh": -20.1789,
+        "mae_skill_pct": 1.553
       }
     },
     "collection_status": {
-      "recorded": 16
+      "recorded": 69
     },
     "latest_collection": {
-      "forecast_run_id": "20261103T142007Z-8b0adfd8",
+      "forecast_run_id": "20261128T142031Z-a3de1b5e",
       "status": "recorded",
       "message": "Frozen candidate; all training actuals available before origin; first capture only",
-      "recorded_at_utc": "2026-11-03T14:20:23.971695+00:00"
+      "recorded_at_utc": "2026-11-28T14:20:44.688478+00:00"
     },
     "first_recorded_at_utc": "2026-10-27T04:19:40.820044+00:00",
-    "observed_days": 7.42,
-    "assessment_ready": false,
+    "observed_days": 32.42,
+    "assessment_ready": true,
     "assessment_gate": "28 days, 40 scored origins, 500 unique target hours and one frozen specification; manual review only"
   },
   "model_status": {
@@ -178,22 +238,22 @@
       "name": "residual_hgb",
       "version": "0.1",
       "status": "shadow_only",
-      "trained_at_utc": "2026-10-31T21:22:23+00:00",
-      "walk_forward_n": 17132,
-      "walk_forward_champion_mae_eur_mwh": 35.628,
-      "walk_forward_challenger_mae_eur_mwh": 35.965,
-      "walk_forward_mae_skill_pct": -0.95,
+      "trained_at_utc": "2026-11-03T16:24:19+00:00",
+      "walk_forward_n": 17995,
+      "walk_forward_champion_mae_eur_mwh": 41.167,
+      "walk_forward_challenger_mae_eur_mwh": 42.304,
+      "walk_forward_mae_skill_pct": -2.76,
       "walk_forward_issue_start": "2026-09-01T21:59:16+00:00",
-      "walk_forward_issue_end": "2026-10-31T14:19:55+00:00",
+      "walk_forward_issue_end": "2026-11-03T14:20:07+00:00",
       "sample_is_thin": false,
       "outperforms_champion": false
     },
     "evaluation": {
-      "scored_hours": 32779,
-      "scored_forecast_runs": 135,
-      "mae_eur_mwh": 44.04,
-      "baseline_mae_eur_mwh": 48.19,
-      "p10_p90_coverage": 0.676
+      "scored_hours": 46030,
+      "scored_forecast_runs": 188,
+      "mae_eur_mwh": 50.89,
+      "baseline_mae_eur_mwh": 56.22,
+      "p10_p90_coverage": 0.63
     },
     "challenger_training_ready": true,
     "training_gate": "1000 scored hours and 20 scored forecast runs",
@@ -201,180 +261,432 @@
   },
   "forecast_quality": {
     "overall": {
-      "n": 32779,
-      "mae_eur_mwh": 44.04,
-      "bias_eur_mwh": -10.49,
-      "rmse_eur_mwh": 66.72,
-      "baseline_mae_eur_mwh": 48.19,
-      "p10_p90_coverage": 0.676,
-      "skill_vs_baseline_pct": 8.6
+      "n": 46030,
+      "mae_eur_mwh": 50.89,
+      "bias_eur_mwh": -12.5,
+      "rmse_eur_mwh": 75.32,
+      "baseline_mae_eur_mwh": 56.22,
+      "p10_p90_coverage": 0.63,
+      "skill_vs_baseline_pct": 9.5
     },
     "by_horizon": {
       "1": {
-        "n": 1201,
-        "mae_eur_mwh": 34.74,
-        "bias_eur_mwh": -14.27,
-        "rmse_eur_mwh": 57.15,
-        "baseline_mae_eur_mwh": 37.55,
-        "p10_p90_coverage": 0.525,
-        "skill_vs_baseline_pct": 7.5
+        "n": 1825,
+        "mae_eur_mwh": 37.22,
+        "bias_eur_mwh": -17.36,
+        "rmse_eur_mwh": 59.98,
+        "baseline_mae_eur_mwh": 40.05,
+        "p10_p90_coverage": 0.517,
+        "skill_vs_baseline_pct": 7.1
       },
       "2": {
-        "n": 3197,
-        "mae_eur_mwh": 43.27,
-        "bias_eur_mwh": -10.05,
-        "rmse_eur_mwh": 64.06,
-        "baseline_mae_eur_mwh": 47.24,
-        "p10_p90_coverage": 0.464,
-        "skill_vs_baseline_pct": 8.4
+        "n": 4423,
+        "mae_eur_mwh": 48.34,
+        "bias_eur_mwh": -8.65,
+        "rmse_eur_mwh": 69.86,
+        "baseline_mae_eur_mwh": 52.46,
+        "p10_p90_coverage": 0.432,
+        "skill_vs_baseline_pct": 7.9
       },
       "3": {
-        "n": 3148,
-        "mae_eur_mwh": 46.39,
-        "bias_eur_mwh": -12.59,
-        "rmse_eur_mwh": 67.96,
-        "baseline_mae_eur_mwh": 51.57,
-        "p10_p90_coverage": 0.53,
-        "skill_vs_baseline_pct": 10.0
+        "n": 4349,
+        "mae_eur_mwh": 52.96,
+        "bias_eur_mwh": -11.87,
+        "rmse_eur_mwh": 76.78,
+        "baseline_mae_eur_mwh": 59.28,
+        "p10_p90_coverage": 0.493,
+        "skill_vs_baseline_pct": 10.7
       },
       "4": {
-        "n": 3100,
-        "mae_eur_mwh": 45.81,
+        "n": 4300,
+        "mae_eur_mwh": 55.37,
         "bias_eur_mwh": -15.1,
-        "rmse_eur_mwh": 67.37,
-        "baseline_mae_eur_mwh": 49.93,
-        "p10_p90_coverage": 0.602,
-        "skill_vs_baseline_pct": 8.3
-      },
-      "5": {
-        "n": 3052,
-        "mae_eur_mwh": 46.99,
-        "bias_eur_mwh": -11.41,
-        "rmse_eur_mwh": 69.17,
-        "baseline_mae_eur_mwh": 51.69,
-        "p10_p90_coverage": 0.622,
-        "skill_vs_baseline_pct": 9.1
-      },
-      "6": {
-        "n": 3004,
-        "mae_eur_mwh": 45.65,
-        "bias_eur_mwh": -14.61,
-        "rmse_eur_mwh": 69.58,
-        "baseline_mae_eur_mwh": 50.82,
-        "p10_p90_coverage": 0.69,
+        "rmse_eur_mwh": 80.01,
+        "baseline_mae_eur_mwh": 61.67,
+        "p10_p90_coverage": 0.544,
         "skill_vs_baseline_pct": 10.2
       },
+      "5": {
+        "n": 4252,
+        "mae_eur_mwh": 55.93,
+        "bias_eur_mwh": -13.81,
+        "rmse_eur_mwh": 80.51,
+        "baseline_mae_eur_mwh": 62.8,
+        "p10_p90_coverage": 0.567,
+        "skill_vs_baseline_pct": 10.9
+      },
+      "6": {
+        "n": 4204,
+        "mae_eur_mwh": 54.03,
+        "bias_eur_mwh": -16.19,
+        "rmse_eur_mwh": 79.35,
+        "baseline_mae_eur_mwh": 61.47,
+        "p10_p90_coverage": 0.623,
+        "skill_vs_baseline_pct": 12.1
+      },
       "7": {
-        "n": 2956,
-        "mae_eur_mwh": 43.88,
-        "bias_eur_mwh": -12.99,
-        "rmse_eur_mwh": 68.89,
-        "baseline_mae_eur_mwh": 48.78,
-        "p10_p90_coverage": 0.734,
-        "skill_vs_baseline_pct": 10.1
+        "n": 4156,
+        "mae_eur_mwh": 50.06,
+        "bias_eur_mwh": -14.81,
+        "rmse_eur_mwh": 76.24,
+        "baseline_mae_eur_mwh": 56.35,
+        "p10_p90_coverage": 0.686,
+        "skill_vs_baseline_pct": 11.2
       },
       "8": {
-        "n": 2908,
-        "mae_eur_mwh": 39.27,
-        "bias_eur_mwh": -6.46,
-        "rmse_eur_mwh": 63.22,
-        "baseline_mae_eur_mwh": 42.97,
-        "p10_p90_coverage": 0.784,
-        "skill_vs_baseline_pct": 8.6
+        "n": 4108,
+        "mae_eur_mwh": 45.66,
+        "bias_eur_mwh": -10.27,
+        "rmse_eur_mwh": 70.65,
+        "baseline_mae_eur_mwh": 50.23,
+        "p10_p90_coverage": 0.738,
+        "skill_vs_baseline_pct": 9.1
       },
       "9": {
-        "n": 2860,
-        "mae_eur_mwh": 39.6,
-        "bias_eur_mwh": -4.76,
-        "rmse_eur_mwh": 62.37,
-        "baseline_mae_eur_mwh": 41.57,
-        "p10_p90_coverage": 0.829,
-        "skill_vs_baseline_pct": 4.7
+        "n": 4060,
+        "mae_eur_mwh": 45.83,
+        "bias_eur_mwh": -9.31,
+        "rmse_eur_mwh": 70.71,
+        "baseline_mae_eur_mwh": 48.5,
+        "p10_p90_coverage": 0.774,
+        "skill_vs_baseline_pct": 5.5
       },
       "10": {
-        "n": 2812,
-        "mae_eur_mwh": 43.16,
-        "bias_eur_mwh": -5.89,
-        "rmse_eur_mwh": 66.91,
-        "baseline_mae_eur_mwh": 45.79,
-        "p10_p90_coverage": 0.809,
-        "skill_vs_baseline_pct": 5.7
+        "n": 4012,
+        "mae_eur_mwh": 49.74,
+        "bias_eur_mwh": -10.44,
+        "rmse_eur_mwh": 74.18,
+        "baseline_mae_eur_mwh": 52.99,
+        "p10_p90_coverage": 0.758,
+        "skill_vs_baseline_pct": 6.1
       },
       "11": {
-        "n": 2764,
-        "mae_eur_mwh": 45.65,
-        "bias_eur_mwh": -9.14,
-        "rmse_eur_mwh": 67.14,
-        "baseline_mae_eur_mwh": 49.77,
-        "p10_p90_coverage": 0.77,
-        "skill_vs_baseline_pct": 8.3
+        "n": 3964,
+        "mae_eur_mwh": 53.43,
+        "bias_eur_mwh": -13.21,
+        "rmse_eur_mwh": 77.24,
+        "baseline_mae_eur_mwh": 58.75,
+        "p10_p90_coverage": 0.726,
+        "skill_vs_baseline_pct": 9.1
       },
       "12": {
-        "n": 1777,
-        "mae_eur_mwh": 50.75,
-        "bias_eur_mwh": -9.46,
-        "rmse_eur_mwh": 72.23,
-        "baseline_mae_eur_mwh": 57.07,
-        "p10_p90_coverage": 0.736,
-        "skill_vs_baseline_pct": 11.1
+        "n": 2377,
+        "mae_eur_mwh": 56.48,
+        "bias_eur_mwh": -11.13,
+        "rmse_eur_mwh": 79.63,
+        "baseline_mae_eur_mwh": 63.72,
+        "p10_p90_coverage": 0.71,
+        "skill_vs_baseline_pct": 11.4
       }
     },
     "weak_spots": [
       {
         "label": "D+12",
-        "mae_eur_mwh": 50.75,
-        "bias_eur_mwh": -9.46,
-        "coverage": 0.736,
-        "n": 1777
+        "mae_eur_mwh": 56.48,
+        "bias_eur_mwh": -11.13,
+        "coverage": 0.71,
+        "n": 2377
       },
       {
         "label": "D+5",
-        "mae_eur_mwh": 46.99,
-        "bias_eur_mwh": -11.41,
-        "coverage": 0.622,
-        "n": 3052
+        "mae_eur_mwh": 55.93,
+        "bias_eur_mwh": -13.81,
+        "coverage": 0.567,
+        "n": 4252
       },
       {
-        "label": "D+3",
-        "mae_eur_mwh": 46.39,
-        "bias_eur_mwh": -12.59,
-        "coverage": 0.53,
-        "n": 3148
+        "label": "D+4",
+        "mae_eur_mwh": 55.37,
+        "bias_eur_mwh": -15.1,
+        "coverage": 0.544,
+        "n": 4300
       }
     ],
-    "scored_hours": 32779,
-    "scored_forecast_runs": 135,
+    "scored_hours": 46030,
+    "scored_forecast_runs": 188,
     "training_ready": true,
     "walk_forward_ready": true,
     "training_gate": "1000 scored hours + 20 scored forecast runs",
     "walk_forward_gate": "1500 scored hours + 30 scored forecast runs"
   },
-  "previous_forecast_run_id": "20261103T041906Z-78f87112",
+  "previous_forecast_run_id": "20261128T134533Z-ed2ac106",
+  "market_event_coverage": {
+    "status": "ok",
+    "queries_succeeded": 8,
+    "queries_total": 8
+  },
+  "market_events": [
+    {
+      "title": "Siirtoyhteyden suunniteltu huolto: FI–SE3",
+      "source_url": "https://transparency.entsoe.eu/",
+      "source_name": "ENTSO-E Transparency Platform",
+      "start_utc": "2026-02-24T23:00:00+00:00",
+      "end_utc": "2026-12-20T22:59:00+00:00",
+      "observed_at_utc": "2026-11-28T14:19:26.667806+00:00",
+      "price_direction": "unknown",
+      "description": "ENTSO-E:n julkaisema siirtoinfrastruktuurin käytettävyysilmoitus; kapasiteetin muutos ei ole vahvistettu.",
+      "category": "transmission_unavailability",
+      "event_id": "entsoe-A78-SE3-10YFI-1--------U-10Y1001A1001A46L-vMu9zROXIXGlEzGIJ3TSkA-1-2026-02-24T23:00:00+00:00",
+      "affected_days": [
+        {
+          "date": "2026-11-30",
+          "d_plus": 2
+        },
+        {
+          "date": "2026-12-01",
+          "d_plus": 3
+        },
+        {
+          "date": "2026-12-02",
+          "d_plus": 4
+        },
+        {
+          "date": "2026-12-03",
+          "d_plus": 5
+        },
+        {
+          "date": "2026-12-04",
+          "d_plus": 6
+        },
+        {
+          "date": "2026-12-05",
+          "d_plus": 7
+        },
+        {
+          "date": "2026-12-06",
+          "d_plus": 8
+        },
+        {
+          "date": "2026-12-07",
+          "d_plus": 9
+        },
+        {
+          "date": "2026-12-08",
+          "d_plus": 10
+        },
+        {
+          "date": "2026-12-09",
+          "d_plus": 11
+        },
+        {
+          "date": "2026-12-10",
+          "d_plus": 12
+        }
+      ]
+    },
+    {
+      "title": "Tuotantoyksikön suunniteltu huolto",
+      "source_url": "https://transparency.entsoe.eu/",
+      "source_name": "ENTSO-E Transparency Platform",
+      "start_utc": "2026-10-07T00:00:00+00:00",
+      "end_utc": "2026-11-29T14:00:00+00:00",
+      "observed_at_utc": "2026-11-28T14:19:26.667806+00:00",
+      "price_direction": "unknown",
+      "description": "Yearly maintenance break.",
+      "category": "generation_unavailability",
+      "event_id": "entsoe-A77----CmQUCZ_Eph4q-Gc0OZZ-Ew-1-2026-10-07T00:00:00+00:00",
+      "affected_days": []
+    },
+    {
+      "title": "Tuotantoyksikön suunniteltu huolto",
+      "source_url": "https://transparency.entsoe.eu/",
+      "source_name": "ENTSO-E Transparency Platform",
+      "start_utc": "2026-10-15T11:15:00+00:00",
+      "end_utc": "2027-04-18T15:00:00+00:00",
+      "observed_at_utc": "2026-11-28T14:19:26.667806+00:00",
+      "price_direction": "unknown",
+      "description": "Generator rotor limitation",
+      "category": "generation_unavailability",
+      "event_id": "entsoe-A80----FDsGvSt_gmX4WCdbQYkrSw-1-2026-10-15T11:15:00+00:00",
+      "affected_days": [
+        {
+          "date": "2026-11-30",
+          "d_plus": 2
+        },
+        {
+          "date": "2026-12-01",
+          "d_plus": 3
+        },
+        {
+          "date": "2026-12-02",
+          "d_plus": 4
+        },
+        {
+          "date": "2026-12-03",
+          "d_plus": 5
+        },
+        {
+          "date": "2026-12-04",
+          "d_plus": 6
+        },
+        {
+          "date": "2026-12-05",
+          "d_plus": 7
+        },
+        {
+          "date": "2026-12-06",
+          "d_plus": 8
+        },
+        {
+          "date": "2026-12-07",
+          "d_plus": 9
+        },
+        {
+          "date": "2026-12-08",
+          "d_plus": 10
+        },
+        {
+          "date": "2026-12-09",
+          "d_plus": 11
+        },
+        {
+          "date": "2026-12-10",
+          "d_plus": 12
+        }
+      ]
+    },
+    {
+      "title": "Tuotantoyksikön suunniteltu huolto",
+      "source_url": "https://transparency.entsoe.eu/",
+      "source_name": "ENTSO-E Transparency Platform",
+      "start_utc": "2026-11-17T23:00:00+00:00",
+      "end_utc": "2026-12-11T23:00:00+00:00",
+      "observed_at_utc": "2026-11-28T14:19:26.667806+00:00",
+      "price_direction": "unknown",
+      "description": "VuBKT4 maintenance limits VuB6 to the half power",
+      "category": "generation_unavailability",
+      "event_id": "entsoe-A80----lVvXLhcyPKkTY9Wj9Kk25A-1-2026-11-17T23:00:00+00:00",
+      "affected_days": [
+        {
+          "date": "2026-11-30",
+          "d_plus": 2
+        },
+        {
+          "date": "2026-12-01",
+          "d_plus": 3
+        },
+        {
+          "date": "2026-12-02",
+          "d_plus": 4
+        },
+        {
+          "date": "2026-12-03",
+          "d_plus": 5
+        },
+        {
+          "date": "2026-12-04",
+          "d_plus": 6
+        },
+        {
+          "date": "2026-12-05",
+          "d_plus": 7
+        },
+        {
+          "date": "2026-12-06",
+          "d_plus": 8
+        },
+        {
+          "date": "2026-12-07",
+          "d_plus": 9
+        },
+        {
+          "date": "2026-12-08",
+          "d_plus": 10
+        },
+        {
+          "date": "2026-12-09",
+          "d_plus": 11
+        },
+        {
+          "date": "2026-12-10",
+          "d_plus": 12
+        }
+      ]
+    },
+    {
+      "title": "Tuotantoyksikön suunniteltu huolto",
+      "source_url": "https://transparency.entsoe.eu/",
+      "source_name": "ENTSO-E Transparency Platform",
+      "start_utc": "2026-11-17T23:00:00+00:00",
+      "end_utc": "2026-12-11T23:00:00+00:00",
+      "observed_at_utc": "2026-11-28T14:19:26.667806+00:00",
+      "price_direction": "unknown",
+      "description": "Maintenance postponed. Three weeks of oil firing updates, followed by one week of tuning runs.",
+      "category": "generation_unavailability",
+      "event_id": "entsoe-A80----oEEujaK7RXg4V6nPWK62lA-1-2026-11-17T23:00:00+00:00",
+      "affected_days": [
+        {
+          "date": "2026-11-30",
+          "d_plus": 2
+        },
+        {
+          "date": "2026-12-01",
+          "d_plus": 3
+        },
+        {
+          "date": "2026-12-02",
+          "d_plus": 4
+        },
+        {
+          "date": "2026-12-03",
+          "d_plus": 5
+        },
+        {
+          "date": "2026-12-04",
+          "d_plus": 6
+        },
+        {
+          "date": "2026-12-05",
+          "d_plus": 7
+        },
+        {
+          "date": "2026-12-06",
+          "d_plus": 8
+        },
+        {
+          "date": "2026-12-07",
+          "d_plus": 9
+        },
+        {
+          "date": "2026-12-08",
+          "d_plus": 10
+        },
+        {
+          "date": "2026-12-09",
+          "d_plus": 11
+        },
+        {
+          "date": "2026-12-10",
+          "d_plus": 12
+        }
+      ]
+    }
+  ],
   "data_quality": "fundamental_v0.7_no_historical_training",
   "freshness": {
     "overall": "fresh",
     "sources": [
       {
         "source": "Fingrid",
-        "timestamp": "2026-11-03T14:16:10+00:00",
+        "timestamp": "2026-11-28T14:16:25+00:00",
         "age_minutes": 5.0,
         "state": "fresh"
       },
       {
         "source": "Nord Pool",
-        "timestamp": "2026-11-03T14:16:56+00:00",
+        "timestamp": "2026-11-28T14:17:10+00:00",
         "age_minutes": 4.0,
         "state": "fresh"
       },
       {
         "source": "Sää",
-        "timestamp": "2026-11-03T14:19:46+00:00",
-        "age_minutes": 1.0,
+        "timestamp": "2026-11-28T14:19:09+00:00",
+        "age_minutes": 2.0,
         "state": "fresh"
       },
       {
         "source": "ENTSO-E",
-        "timestamp": "2026-11-03T14:16:58+00:00",
+        "timestamp": "2026-11-28T14:17:11+00:00",
         "age_minutes": 4.0,
         "state": "fresh"
       }
@@ -382,1463 +694,1290 @@
   },
   "published_day_ahead": [
     {
-      "date": "2026-11-03",
+      "date": "2026-11-28",
       "d_plus": 0,
       "value_type": "day_ahead",
       "published": true,
-      "mean_snt_kwh_vat": 8.69,
-      "min_snt_kwh_vat": 0.57,
-      "max_snt_kwh_vat": 38.69,
+      "mean_snt_kwh_vat": 12.68,
+      "min_snt_kwh_vat": 7.31,
+      "max_snt_kwh_vat": 18.82,
       "min_price_detail": {
-        "price_snt_kwh_vat": 0.57,
-        "valid_time": "2026-11-03T04:45:00+02:00",
-        "window": "04:45–05:00",
-        "resolution_minutes": 15
-      },
-      "max_price_detail": {
-        "price_snt_kwh_vat": 38.69,
-        "valid_time": "2026-11-03T20:45:00+02:00",
-        "window": "20:45–21:00",
-        "resolution_minutes": 15
-      },
-      "price_resolution_minutes": 15,
-      "cheapest_3h": {
-        "window": "02:30–05:30",
-        "mean_snt_kwh_vat": 0.6
-      },
-      "expensive_3h": {
-        "window": "19:30–22:30",
-        "mean_snt_kwh_vat": 33.48
-      },
-      "cheapest_hour": {
-        "hour": 3,
-        "valid_time": "2026-11-03T03:00:00+02:00",
-        "price_snt_kwh_vat": 0.6
-      },
-      "expensive_hour": {
-        "hour": 20,
-        "valid_time": "2026-11-03T20:00:00+02:00",
-        "price_snt_kwh_vat": 33.29
-      },
-      "hourly": [
-        {
-          "hour": 0,
-          "valid_time": "2026-11-03T00:00:00+02:00",
-          "price_snt_kwh_vat": 0.88
-        },
-        {
-          "hour": 1,
-          "valid_time": "2026-11-03T01:00:00+02:00",
-          "price_snt_kwh_vat": 0.72
-        },
-        {
-          "hour": 2,
-          "valid_time": "2026-11-03T02:00:00+02:00",
-          "price_snt_kwh_vat": 0.64
-        },
-        {
-          "hour": 3,
-          "valid_time": "2026-11-03T03:00:00+02:00",
-          "price_snt_kwh_vat": 0.6
-        },
-        {
-          "hour": 4,
-          "valid_time": "2026-11-03T04:00:00+02:00",
-          "price_snt_kwh_vat": 0.6
-        },
-        {
-          "hour": 5,
-          "valid_time": "2026-11-03T05:00:00+02:00",
-          "price_snt_kwh_vat": 0.62
-        },
-        {
-          "hour": 6,
-          "valid_time": "2026-11-03T06:00:00+02:00",
-          "price_snt_kwh_vat": 0.67
-        },
-        {
-          "hour": 7,
-          "valid_time": "2026-11-03T07:00:00+02:00",
-          "price_snt_kwh_vat": 1.08
-        },
-        {
-          "hour": 8,
-          "valid_time": "2026-11-03T08:00:00+02:00",
-          "price_snt_kwh_vat": 1.89
-        },
-        {
-          "hour": 9,
-          "valid_time": "2026-11-03T09:00:00+02:00",
-          "price_snt_kwh_vat": 2.18
-        },
-        {
-          "hour": 10,
-          "valid_time": "2026-11-03T10:00:00+02:00",
-          "price_snt_kwh_vat": 1.87
-        },
-        {
-          "hour": 11,
-          "valid_time": "2026-11-03T11:00:00+02:00",
-          "price_snt_kwh_vat": 2.02
-        },
-        {
-          "hour": 12,
-          "valid_time": "2026-11-03T12:00:00+02:00",
-          "price_snt_kwh_vat": 2.13
-        },
-        {
-          "hour": 13,
-          "valid_time": "2026-11-03T13:00:00+02:00",
-          "price_snt_kwh_vat": 2.0
-        },
-        {
-          "hour": 14,
-          "valid_time": "2026-11-03T14:00:00+02:00",
-          "price_snt_kwh_vat": 2.87
-        },
-        {
-          "hour": 15,
-          "valid_time": "2026-11-03T15:00:00+02:00",
-          "price_snt_kwh_vat": 3.1
-        },
-        {
-          "hour": 16,
-          "valid_time": "2026-11-03T16:00:00+02:00",
-          "price_snt_kwh_vat": 3.64
-        },
-        {
-          "hour": 17,
-          "valid_time": "2026-11-03T17:00:00+02:00",
-          "price_snt_kwh_vat": 7.06
-        },
-        {
-          "hour": 18,
-          "valid_time": "2026-11-03T18:00:00+02:00",
-          "price_snt_kwh_vat": 17.37
-        },
-        {
-          "hour": 19,
-          "valid_time": "2026-11-03T19:00:00+02:00",
-          "price_snt_kwh_vat": 29.54
-        },
-        {
-          "hour": 20,
-          "valid_time": "2026-11-03T20:00:00+02:00",
-          "price_snt_kwh_vat": 33.29
-        },
-        {
-          "hour": 21,
-          "valid_time": "2026-11-03T21:00:00+02:00",
-          "price_snt_kwh_vat": 33.23
-        },
-        {
-          "hour": 22,
-          "valid_time": "2026-11-03T22:00:00+02:00",
-          "price_snt_kwh_vat": 33.08
-        },
-        {
-          "hour": 23,
-          "valid_time": "2026-11-03T23:00:00+02:00",
-          "price_snt_kwh_vat": 27.57
-        }
-      ],
-      "resolution_prices": [
-        {
-          "valid_time": "2026-11-03T00:00:00+02:00",
-          "price_snt_kwh_vat": 1.25
-        },
-        {
-          "valid_time": "2026-11-03T00:15:00+02:00",
-          "price_snt_kwh_vat": 0.83
-        },
-        {
-          "valid_time": "2026-11-03T00:30:00+02:00",
-          "price_snt_kwh_vat": 0.76
-        },
-        {
-          "valid_time": "2026-11-03T00:45:00+02:00",
-          "price_snt_kwh_vat": 0.67
-        },
-        {
-          "valid_time": "2026-11-03T01:00:00+02:00",
-          "price_snt_kwh_vat": 0.78
-        },
-        {
-          "valid_time": "2026-11-03T01:15:00+02:00",
-          "price_snt_kwh_vat": 0.75
-        },
-        {
-          "valid_time": "2026-11-03T01:30:00+02:00",
-          "price_snt_kwh_vat": 0.68
-        },
-        {
-          "valid_time": "2026-11-03T01:45:00+02:00",
-          "price_snt_kwh_vat": 0.67
-        },
-        {
-          "valid_time": "2026-11-03T02:00:00+02:00",
-          "price_snt_kwh_vat": 0.69
-        },
-        {
-          "valid_time": "2026-11-03T02:15:00+02:00",
-          "price_snt_kwh_vat": 0.65
-        },
-        {
-          "valid_time": "2026-11-03T02:30:00+02:00",
-          "price_snt_kwh_vat": 0.62
-        },
-        {
-          "valid_time": "2026-11-03T02:45:00+02:00",
-          "price_snt_kwh_vat": 0.6
-        },
-        {
-          "valid_time": "2026-11-03T03:00:00+02:00",
-          "price_snt_kwh_vat": 0.62
-        },
-        {
-          "valid_time": "2026-11-03T03:15:00+02:00",
-          "price_snt_kwh_vat": 0.6
-        },
-        {
-          "valid_time": "2026-11-03T03:30:00+02:00",
-          "price_snt_kwh_vat": 0.59
-        },
-        {
-          "valid_time": "2026-11-03T03:45:00+02:00",
-          "price_snt_kwh_vat": 0.58
-        },
-        {
-          "valid_time": "2026-11-03T04:00:00+02:00",
-          "price_snt_kwh_vat": 0.6
-        },
-        {
-          "valid_time": "2026-11-03T04:15:00+02:00",
-          "price_snt_kwh_vat": 0.62
-        },
-        {
-          "valid_time": "2026-11-03T04:30:00+02:00",
-          "price_snt_kwh_vat": 0.59
-        },
-        {
-          "valid_time": "2026-11-03T04:45:00+02:00",
-          "price_snt_kwh_vat": 0.57
-        },
-        {
-          "valid_time": "2026-11-03T05:00:00+02:00",
-          "price_snt_kwh_vat": 0.6
-        },
-        {
-          "valid_time": "2026-11-03T05:15:00+02:00",
-          "price_snt_kwh_vat": 0.61
-        },
-        {
-          "valid_time": "2026-11-03T05:30:00+02:00",
-          "price_snt_kwh_vat": 0.63
-        },
-        {
-          "valid_time": "2026-11-03T05:45:00+02:00",
-          "price_snt_kwh_vat": 0.64
-        },
-        {
-          "valid_time": "2026-11-03T06:00:00+02:00",
-          "price_snt_kwh_vat": 0.62
-        },
-        {
-          "valid_time": "2026-11-03T06:15:00+02:00",
-          "price_snt_kwh_vat": 0.63
-        },
-        {
-          "valid_time": "2026-11-03T06:30:00+02:00",
-          "price_snt_kwh_vat": 0.69
-        },
-        {
-          "valid_time": "2026-11-03T06:45:00+02:00",
-          "price_snt_kwh_vat": 0.75
-        },
-        {
-          "valid_time": "2026-11-03T07:00:00+02:00",
-          "price_snt_kwh_vat": 0.65
-        },
-        {
-          "valid_time": "2026-11-03T07:15:00+02:00",
-          "price_snt_kwh_vat": 0.87
-        },
-        {
-          "valid_time": "2026-11-03T07:30:00+02:00",
-          "price_snt_kwh_vat": 1.36
-        },
-        {
-          "valid_time": "2026-11-03T07:45:00+02:00",
-          "price_snt_kwh_vat": 1.44
-        },
-        {
-          "valid_time": "2026-11-03T08:00:00+02:00",
-          "price_snt_kwh_vat": 1.76
-        },
-        {
-          "valid_time": "2026-11-03T08:15:00+02:00",
-          "price_snt_kwh_vat": 1.88
-        },
-        {
-          "valid_time": "2026-11-03T08:30:00+02:00",
-          "price_snt_kwh_vat": 1.84
-        },
-        {
-          "valid_time": "2026-11-03T08:45:00+02:00",
-          "price_snt_kwh_vat": 2.09
-        },
-        {
-          "valid_time": "2026-11-03T09:00:00+02:00",
-          "price_snt_kwh_vat": 2.45
-        },
-        {
-          "valid_time": "2026-11-03T09:15:00+02:00",
-          "price_snt_kwh_vat": 2.39
-        },
-        {
-          "valid_time": "2026-11-03T09:30:00+02:00",
-          "price_snt_kwh_vat": 1.85
-        },
-        {
-          "valid_time": "2026-11-03T09:45:00+02:00",
-          "price_snt_kwh_vat": 2.04
-        },
-        {
-          "valid_time": "2026-11-03T10:00:00+02:00",
-          "price_snt_kwh_vat": 2.04
-        },
-        {
-          "valid_time": "2026-11-03T10:15:00+02:00",
-          "price_snt_kwh_vat": 1.79
-        },
-        {
-          "valid_time": "2026-11-03T10:30:00+02:00",
-          "price_snt_kwh_vat": 1.71
-        },
-        {
-          "valid_time": "2026-11-03T10:45:00+02:00",
-          "price_snt_kwh_vat": 1.94
-        },
-        {
-          "valid_time": "2026-11-03T11:00:00+02:00",
-          "price_snt_kwh_vat": 1.86
-        },
-        {
-          "valid_time": "2026-11-03T11:15:00+02:00",
-          "price_snt_kwh_vat": 1.77
-        },
-        {
-          "valid_time": "2026-11-03T11:30:00+02:00",
-          "price_snt_kwh_vat": 1.99
-        },
-        {
-          "valid_time": "2026-11-03T11:45:00+02:00",
-          "price_snt_kwh_vat": 2.47
-        },
-        {
-          "valid_time": "2026-11-03T12:00:00+02:00",
-          "price_snt_kwh_vat": 1.38
-        },
-        {
-          "valid_time": "2026-11-03T12:15:00+02:00",
-          "price_snt_kwh_vat": 1.85
-        },
-        {
-          "valid_time": "2026-11-03T12:30:00+02:00",
-          "price_snt_kwh_vat": 2.47
-        },
-        {
-          "valid_time": "2026-11-03T12:45:00+02:00",
-          "price_snt_kwh_vat": 2.84
-        },
-        {
-          "valid_time": "2026-11-03T13:00:00+02:00",
-          "price_snt_kwh_vat": 1.29
-        },
-        {
-          "valid_time": "2026-11-03T13:15:00+02:00",
-          "price_snt_kwh_vat": 1.7
-        },
-        {
-          "valid_time": "2026-11-03T13:30:00+02:00",
-          "price_snt_kwh_vat": 2.3
-        },
-        {
-          "valid_time": "2026-11-03T13:45:00+02:00",
-          "price_snt_kwh_vat": 2.73
-        },
-        {
-          "valid_time": "2026-11-03T14:00:00+02:00",
-          "price_snt_kwh_vat": 1.99
-        },
-        {
-          "valid_time": "2026-11-03T14:15:00+02:00",
-          "price_snt_kwh_vat": 2.45
-        },
-        {
-          "valid_time": "2026-11-03T14:30:00+02:00",
-          "price_snt_kwh_vat": 2.96
-        },
-        {
-          "valid_time": "2026-11-03T14:45:00+02:00",
-          "price_snt_kwh_vat": 4.08
-        },
-        {
-          "valid_time": "2026-11-03T15:00:00+02:00",
-          "price_snt_kwh_vat": 2.43
-        },
-        {
-          "valid_time": "2026-11-03T15:15:00+02:00",
-          "price_snt_kwh_vat": 3.15
-        },
-        {
-          "valid_time": "2026-11-03T15:30:00+02:00",
-          "price_snt_kwh_vat": 3.48
-        },
-        {
-          "valid_time": "2026-11-03T15:45:00+02:00",
-          "price_snt_kwh_vat": 3.33
-        },
-        {
-          "valid_time": "2026-11-03T16:00:00+02:00",
-          "price_snt_kwh_vat": 2.97
-        },
-        {
-          "valid_time": "2026-11-03T16:15:00+02:00",
-          "price_snt_kwh_vat": 3.31
-        },
-        {
-          "valid_time": "2026-11-03T16:30:00+02:00",
-          "price_snt_kwh_vat": 3.76
-        },
-        {
-          "valid_time": "2026-11-03T16:45:00+02:00",
-          "price_snt_kwh_vat": 4.51
-        },
-        {
-          "valid_time": "2026-11-03T17:00:00+02:00",
-          "price_snt_kwh_vat": 3.54
-        },
-        {
-          "valid_time": "2026-11-03T17:15:00+02:00",
-          "price_snt_kwh_vat": 5.02
-        },
-        {
-          "valid_time": "2026-11-03T17:30:00+02:00",
-          "price_snt_kwh_vat": 6.7
-        },
-        {
-          "valid_time": "2026-11-03T17:45:00+02:00",
-          "price_snt_kwh_vat": 12.98
-        },
-        {
-          "valid_time": "2026-11-03T18:00:00+02:00",
-          "price_snt_kwh_vat": 6.79
-        },
-        {
-          "valid_time": "2026-11-03T18:15:00+02:00",
-          "price_snt_kwh_vat": 16.61
-        },
-        {
-          "valid_time": "2026-11-03T18:30:00+02:00",
-          "price_snt_kwh_vat": 18.82
-        },
-        {
-          "valid_time": "2026-11-03T18:45:00+02:00",
-          "price_snt_kwh_vat": 27.24
-        },
-        {
-          "valid_time": "2026-11-03T19:00:00+02:00",
-          "price_snt_kwh_vat": 26.33
-        },
-        {
-          "valid_time": "2026-11-03T19:15:00+02:00",
-          "price_snt_kwh_vat": 28.0
-        },
-        {
-          "valid_time": "2026-11-03T19:30:00+02:00",
-          "price_snt_kwh_vat": 31.38
-        },
-        {
-          "valid_time": "2026-11-03T19:45:00+02:00",
-          "price_snt_kwh_vat": 32.45
-        },
-        {
-          "valid_time": "2026-11-03T20:00:00+02:00",
-          "price_snt_kwh_vat": 29.41
-        },
-        {
-          "valid_time": "2026-11-03T20:15:00+02:00",
-          "price_snt_kwh_vat": 29.72
-        },
-        {
-          "valid_time": "2026-11-03T20:30:00+02:00",
-          "price_snt_kwh_vat": 35.32
-        },
-        {
-          "valid_time": "2026-11-03T20:45:00+02:00",
-          "price_snt_kwh_vat": 38.69
-        },
-        {
-          "valid_time": "2026-11-03T21:00:00+02:00",
-          "price_snt_kwh_vat": 29.72
-        },
-        {
-          "valid_time": "2026-11-03T21:15:00+02:00",
-          "price_snt_kwh_vat": 30.75
-        },
-        {
-          "valid_time": "2026-11-03T21:30:00+02:00",
-          "price_snt_kwh_vat": 37.65
-        },
-        {
-          "valid_time": "2026-11-03T21:45:00+02:00",
-          "price_snt_kwh_vat": 34.78
-        },
-        {
-          "valid_time": "2026-11-03T22:00:00+02:00",
-          "price_snt_kwh_vat": 37.36
-        },
-        {
-          "valid_time": "2026-11-03T22:15:00+02:00",
-          "price_snt_kwh_vat": 34.47
-        },
-        {
-          "valid_time": "2026-11-03T22:30:00+02:00",
-          "price_snt_kwh_vat": 31.2
-        },
-        {
-          "valid_time": "2026-11-03T22:45:00+02:00",
-          "price_snt_kwh_vat": 29.29
-        },
-        {
-          "valid_time": "2026-11-03T23:00:00+02:00",
-          "price_snt_kwh_vat": 31.9
-        },
-        {
-          "valid_time": "2026-11-03T23:15:00+02:00",
-          "price_snt_kwh_vat": 30.47
-        },
-        {
-          "valid_time": "2026-11-03T23:30:00+02:00",
-          "price_snt_kwh_vat": 27.8
-        },
-        {
-          "valid_time": "2026-11-03T23:45:00+02:00",
-          "price_snt_kwh_vat": 20.11
-        }
-      ],
-      "observations": 96,
-      "price_run_issue_time": "2026-11-03T14:16:56+00:00"
-    },
-    {
-      "date": "2026-11-04",
-      "d_plus": 1,
-      "value_type": "day_ahead",
-      "published": true,
-      "mean_snt_kwh_vat": 2.59,
-      "min_snt_kwh_vat": 0.32,
-      "max_snt_kwh_vat": 29.98,
-      "min_price_detail": {
-        "price_snt_kwh_vat": 0.32,
-        "valid_time": "2026-11-04T23:45:00+02:00",
+        "price_snt_kwh_vat": 7.31,
+        "valid_time": "2026-11-28T23:45:00+02:00",
         "window": "23:45–00:00",
         "resolution_minutes": 15
       },
       "max_price_detail": {
-        "price_snt_kwh_vat": 29.98,
-        "valid_time": "2026-11-04T00:00:00+02:00",
+        "price_snt_kwh_vat": 18.82,
+        "valid_time": "2026-11-28T00:00:00+02:00",
         "window": "00:00–00:15",
         "resolution_minutes": 15
       },
       "price_resolution_minutes": 15,
       "cheapest_3h": {
-        "window": "21:00–00:00",
-        "mean_snt_kwh_vat": 0.52
+        "window": "07:45–10:45",
+        "mean_snt_kwh_vat": 9.7
       },
       "expensive_3h": {
-        "window": "00:00–03:00",
-        "mean_snt_kwh_vat": 11.35
+        "window": "16:30–19:30",
+        "mean_snt_kwh_vat": 16.08
       },
       "cheapest_hour": {
-        "hour": 23,
-        "valid_time": "2026-11-04T23:00:00+02:00",
-        "price_snt_kwh_vat": 0.36
+        "hour": 9,
+        "valid_time": "2026-11-28T09:00:00+02:00",
+        "price_snt_kwh_vat": 9.45
       },
       "expensive_hour": {
-        "hour": 0,
-        "valid_time": "2026-11-04T00:00:00+02:00",
-        "price_snt_kwh_vat": 16.96
+        "hour": 1,
+        "valid_time": "2026-11-28T01:00:00+02:00",
+        "price_snt_kwh_vat": 15.57
       },
       "hourly": [
         {
           "hour": 0,
-          "valid_time": "2026-11-04T00:00:00+02:00",
-          "price_snt_kwh_vat": 16.96
+          "valid_time": "2026-11-28T00:00:00+02:00",
+          "price_snt_kwh_vat": 12.94
         },
         {
           "hour": 1,
-          "valid_time": "2026-11-04T01:00:00+02:00",
-          "price_snt_kwh_vat": 14.7
+          "valid_time": "2026-11-28T01:00:00+02:00",
+          "price_snt_kwh_vat": 15.57
         },
         {
           "hour": 2,
-          "valid_time": "2026-11-04T02:00:00+02:00",
-          "price_snt_kwh_vat": 2.38
+          "valid_time": "2026-11-28T02:00:00+02:00",
+          "price_snt_kwh_vat": 14.2
         },
         {
           "hour": 3,
-          "valid_time": "2026-11-04T03:00:00+02:00",
-          "price_snt_kwh_vat": 0.97
+          "valid_time": "2026-11-28T03:00:00+02:00",
+          "price_snt_kwh_vat": 11.97
         },
         {
           "hour": 4,
-          "valid_time": "2026-11-04T04:00:00+02:00",
-          "price_snt_kwh_vat": 0.97
+          "valid_time": "2026-11-28T04:00:00+02:00",
+          "price_snt_kwh_vat": 12.18
         },
         {
           "hour": 5,
-          "valid_time": "2026-11-04T05:00:00+02:00",
-          "price_snt_kwh_vat": 1.06
+          "valid_time": "2026-11-28T05:00:00+02:00",
+          "price_snt_kwh_vat": 12.17
         },
         {
           "hour": 6,
-          "valid_time": "2026-11-04T06:00:00+02:00",
-          "price_snt_kwh_vat": 1.33
+          "valid_time": "2026-11-28T06:00:00+02:00",
+          "price_snt_kwh_vat": 12.41
         },
         {
           "hour": 7,
-          "valid_time": "2026-11-04T07:00:00+02:00",
-          "price_snt_kwh_vat": 2.28
+          "valid_time": "2026-11-28T07:00:00+02:00",
+          "price_snt_kwh_vat": 11.97
         },
         {
           "hour": 8,
-          "valid_time": "2026-11-04T08:00:00+02:00",
-          "price_snt_kwh_vat": 2.39
+          "valid_time": "2026-11-28T08:00:00+02:00",
+          "price_snt_kwh_vat": 9.85
         },
         {
           "hour": 9,
-          "valid_time": "2026-11-04T09:00:00+02:00",
-          "price_snt_kwh_vat": 1.86
+          "valid_time": "2026-11-28T09:00:00+02:00",
+          "price_snt_kwh_vat": 9.45
         },
         {
           "hour": 10,
-          "valid_time": "2026-11-04T10:00:00+02:00",
-          "price_snt_kwh_vat": 1.57
+          "valid_time": "2026-11-28T10:00:00+02:00",
+          "price_snt_kwh_vat": 10.04
         },
         {
           "hour": 11,
-          "valid_time": "2026-11-04T11:00:00+02:00",
-          "price_snt_kwh_vat": 1.3
+          "valid_time": "2026-11-28T11:00:00+02:00",
+          "price_snt_kwh_vat": 12.68
         },
         {
           "hour": 12,
-          "valid_time": "2026-11-04T12:00:00+02:00",
-          "price_snt_kwh_vat": 1.47
+          "valid_time": "2026-11-28T12:00:00+02:00",
+          "price_snt_kwh_vat": 12.78
         },
         {
           "hour": 13,
-          "valid_time": "2026-11-04T13:00:00+02:00",
-          "price_snt_kwh_vat": 1.48
+          "valid_time": "2026-11-28T13:00:00+02:00",
+          "price_snt_kwh_vat": 11.91
         },
         {
           "hour": 14,
-          "valid_time": "2026-11-04T14:00:00+02:00",
-          "price_snt_kwh_vat": 1.29
+          "valid_time": "2026-11-28T14:00:00+02:00",
+          "price_snt_kwh_vat": 12.23
         },
         {
           "hour": 15,
-          "valid_time": "2026-11-04T15:00:00+02:00",
-          "price_snt_kwh_vat": 1.24
+          "valid_time": "2026-11-28T15:00:00+02:00",
+          "price_snt_kwh_vat": 13.38
         },
         {
           "hour": 16,
-          "valid_time": "2026-11-04T16:00:00+02:00",
-          "price_snt_kwh_vat": 1.57
+          "valid_time": "2026-11-28T16:00:00+02:00",
+          "price_snt_kwh_vat": 14.1
         },
         {
           "hour": 17,
-          "valid_time": "2026-11-04T17:00:00+02:00",
-          "price_snt_kwh_vat": 1.63
+          "valid_time": "2026-11-28T17:00:00+02:00",
+          "price_snt_kwh_vat": 15.3
         },
         {
           "hour": 18,
-          "valid_time": "2026-11-04T18:00:00+02:00",
-          "price_snt_kwh_vat": 1.64
+          "valid_time": "2026-11-28T18:00:00+02:00",
+          "price_snt_kwh_vat": 15.52
         },
         {
           "hour": 19,
-          "valid_time": "2026-11-04T19:00:00+02:00",
-          "price_snt_kwh_vat": 1.54
+          "valid_time": "2026-11-28T19:00:00+02:00",
+          "price_snt_kwh_vat": 15.13
         },
         {
           "hour": 20,
-          "valid_time": "2026-11-04T20:00:00+02:00",
-          "price_snt_kwh_vat": 1.07
+          "valid_time": "2026-11-28T20:00:00+02:00",
+          "price_snt_kwh_vat": 13.43
         },
         {
           "hour": 21,
-          "valid_time": "2026-11-04T21:00:00+02:00",
-          "price_snt_kwh_vat": 0.59
+          "valid_time": "2026-11-28T21:00:00+02:00",
+          "price_snt_kwh_vat": 12.79
         },
         {
           "hour": 22,
-          "valid_time": "2026-11-04T22:00:00+02:00",
-          "price_snt_kwh_vat": 0.6
+          "valid_time": "2026-11-28T22:00:00+02:00",
+          "price_snt_kwh_vat": 12.59
         },
         {
           "hour": 23,
-          "valid_time": "2026-11-04T23:00:00+02:00",
-          "price_snt_kwh_vat": 0.36
+          "valid_time": "2026-11-28T23:00:00+02:00",
+          "price_snt_kwh_vat": 9.59
         }
       ],
       "resolution_prices": [
         {
-          "valid_time": "2026-11-04T00:00:00+02:00",
-          "price_snt_kwh_vat": 29.98
+          "valid_time": "2026-11-28T00:00:00+02:00",
+          "price_snt_kwh_vat": 18.82
         },
         {
-          "valid_time": "2026-11-04T00:15:00+02:00",
-          "price_snt_kwh_vat": 19.66
+          "valid_time": "2026-11-28T00:15:00+02:00",
+          "price_snt_kwh_vat": 13.89
         },
         {
-          "valid_time": "2026-11-04T00:30:00+02:00",
-          "price_snt_kwh_vat": 13.17
+          "valid_time": "2026-11-28T00:30:00+02:00",
+          "price_snt_kwh_vat": 11.06
         },
         {
-          "valid_time": "2026-11-04T00:45:00+02:00",
-          "price_snt_kwh_vat": 5.01
+          "valid_time": "2026-11-28T00:45:00+02:00",
+          "price_snt_kwh_vat": 8.0
         },
         {
-          "valid_time": "2026-11-04T01:00:00+02:00",
-          "price_snt_kwh_vat": 20.69
+          "valid_time": "2026-11-28T01:00:00+02:00",
+          "price_snt_kwh_vat": 18.81
         },
         {
-          "valid_time": "2026-11-04T01:15:00+02:00",
-          "price_snt_kwh_vat": 17.6
+          "valid_time": "2026-11-28T01:15:00+02:00",
+          "price_snt_kwh_vat": 18.48
         },
         {
-          "valid_time": "2026-11-04T01:30:00+02:00",
-          "price_snt_kwh_vat": 14.61
+          "valid_time": "2026-11-28T01:30:00+02:00",
+          "price_snt_kwh_vat": 14.28
         },
         {
-          "valid_time": "2026-11-04T01:45:00+02:00",
-          "price_snt_kwh_vat": 5.89
+          "valid_time": "2026-11-28T01:45:00+02:00",
+          "price_snt_kwh_vat": 10.7
         },
         {
-          "valid_time": "2026-11-04T02:00:00+02:00",
-          "price_snt_kwh_vat": 4.09
+          "valid_time": "2026-11-28T02:00:00+02:00",
+          "price_snt_kwh_vat": 18.82
         },
         {
-          "valid_time": "2026-11-04T02:15:00+02:00",
-          "price_snt_kwh_vat": 3.19
+          "valid_time": "2026-11-28T02:15:00+02:00",
+          "price_snt_kwh_vat": 16.08
         },
         {
-          "valid_time": "2026-11-04T02:30:00+02:00",
-          "price_snt_kwh_vat": 1.25
+          "valid_time": "2026-11-28T02:30:00+02:00",
+          "price_snt_kwh_vat": 12.71
         },
         {
-          "valid_time": "2026-11-04T02:45:00+02:00",
-          "price_snt_kwh_vat": 1.0
+          "valid_time": "2026-11-28T02:45:00+02:00",
+          "price_snt_kwh_vat": 9.2
         },
         {
-          "valid_time": "2026-11-04T03:00:00+02:00",
-          "price_snt_kwh_vat": 1.24
+          "valid_time": "2026-11-28T03:00:00+02:00",
+          "price_snt_kwh_vat": 15.68
         },
         {
-          "valid_time": "2026-11-04T03:15:00+02:00",
-          "price_snt_kwh_vat": 0.99
+          "valid_time": "2026-11-28T03:15:00+02:00",
+          "price_snt_kwh_vat": 13.6
         },
         {
-          "valid_time": "2026-11-04T03:30:00+02:00",
-          "price_snt_kwh_vat": 0.81
+          "valid_time": "2026-11-28T03:30:00+02:00",
+          "price_snt_kwh_vat": 10.04
         },
         {
-          "valid_time": "2026-11-04T03:45:00+02:00",
-          "price_snt_kwh_vat": 0.85
+          "valid_time": "2026-11-28T03:45:00+02:00",
+          "price_snt_kwh_vat": 8.58
         },
         {
-          "valid_time": "2026-11-04T04:00:00+02:00",
-          "price_snt_kwh_vat": 1.04
+          "valid_time": "2026-11-28T04:00:00+02:00",
+          "price_snt_kwh_vat": 15.64
         },
         {
-          "valid_time": "2026-11-04T04:15:00+02:00",
-          "price_snt_kwh_vat": 1.0
+          "valid_time": "2026-11-28T04:15:00+02:00",
+          "price_snt_kwh_vat": 12.55
         },
         {
-          "valid_time": "2026-11-04T04:30:00+02:00",
-          "price_snt_kwh_vat": 0.99
+          "valid_time": "2026-11-28T04:30:00+02:00",
+          "price_snt_kwh_vat": 10.71
         },
         {
-          "valid_time": "2026-11-04T04:45:00+02:00",
-          "price_snt_kwh_vat": 0.85
+          "valid_time": "2026-11-28T04:45:00+02:00",
+          "price_snt_kwh_vat": 9.82
         },
         {
-          "valid_time": "2026-11-04T05:00:00+02:00",
-          "price_snt_kwh_vat": 1.23
+          "valid_time": "2026-11-28T05:00:00+02:00",
+          "price_snt_kwh_vat": 15.3
         },
         {
-          "valid_time": "2026-11-04T05:15:00+02:00",
-          "price_snt_kwh_vat": 1.0
+          "valid_time": "2026-11-28T05:15:00+02:00",
+          "price_snt_kwh_vat": 13.18
         },
         {
-          "valid_time": "2026-11-04T05:30:00+02:00",
-          "price_snt_kwh_vat": 1.0
+          "valid_time": "2026-11-28T05:30:00+02:00",
+          "price_snt_kwh_vat": 10.66
         },
         {
-          "valid_time": "2026-11-04T05:45:00+02:00",
-          "price_snt_kwh_vat": 1.0
+          "valid_time": "2026-11-28T05:45:00+02:00",
+          "price_snt_kwh_vat": 9.55
         },
         {
-          "valid_time": "2026-11-04T06:00:00+02:00",
-          "price_snt_kwh_vat": 1.26
+          "valid_time": "2026-11-28T06:00:00+02:00",
+          "price_snt_kwh_vat": 13.7
         },
         {
-          "valid_time": "2026-11-04T06:15:00+02:00",
-          "price_snt_kwh_vat": 1.27
+          "valid_time": "2026-11-28T06:15:00+02:00",
+          "price_snt_kwh_vat": 12.93
         },
         {
-          "valid_time": "2026-11-04T06:30:00+02:00",
-          "price_snt_kwh_vat": 1.3
+          "valid_time": "2026-11-28T06:30:00+02:00",
+          "price_snt_kwh_vat": 12.09
         },
         {
-          "valid_time": "2026-11-04T06:45:00+02:00",
-          "price_snt_kwh_vat": 1.48
+          "valid_time": "2026-11-28T06:45:00+02:00",
+          "price_snt_kwh_vat": 10.94
         },
         {
-          "valid_time": "2026-11-04T07:00:00+02:00",
-          "price_snt_kwh_vat": 2.01
+          "valid_time": "2026-11-28T07:00:00+02:00",
+          "price_snt_kwh_vat": 12.42
         },
         {
-          "valid_time": "2026-11-04T07:15:00+02:00",
-          "price_snt_kwh_vat": 2.39
+          "valid_time": "2026-11-28T07:15:00+02:00",
+          "price_snt_kwh_vat": 12.56
         },
         {
-          "valid_time": "2026-11-04T07:30:00+02:00",
-          "price_snt_kwh_vat": 2.35
+          "valid_time": "2026-11-28T07:30:00+02:00",
+          "price_snt_kwh_vat": 12.54
         },
         {
-          "valid_time": "2026-11-04T07:45:00+02:00",
-          "price_snt_kwh_vat": 2.39
+          "valid_time": "2026-11-28T07:45:00+02:00",
+          "price_snt_kwh_vat": 10.36
         },
         {
-          "valid_time": "2026-11-04T08:00:00+02:00",
-          "price_snt_kwh_vat": 2.96
+          "valid_time": "2026-11-28T08:00:00+02:00",
+          "price_snt_kwh_vat": 11.93
         },
         {
-          "valid_time": "2026-11-04T08:15:00+02:00",
-          "price_snt_kwh_vat": 2.42
+          "valid_time": "2026-11-28T08:15:00+02:00",
+          "price_snt_kwh_vat": 10.17
         },
         {
-          "valid_time": "2026-11-04T08:30:00+02:00",
-          "price_snt_kwh_vat": 2.39
+          "valid_time": "2026-11-28T08:30:00+02:00",
+          "price_snt_kwh_vat": 8.45
         },
         {
-          "valid_time": "2026-11-04T08:45:00+02:00",
-          "price_snt_kwh_vat": 1.8
+          "valid_time": "2026-11-28T08:45:00+02:00",
+          "price_snt_kwh_vat": 8.85
         },
         {
-          "valid_time": "2026-11-04T09:00:00+02:00",
-          "price_snt_kwh_vat": 2.02
+          "valid_time": "2026-11-28T09:00:00+02:00",
+          "price_snt_kwh_vat": 8.66
         },
         {
-          "valid_time": "2026-11-04T09:15:00+02:00",
-          "price_snt_kwh_vat": 1.89
+          "valid_time": "2026-11-28T09:15:00+02:00",
+          "price_snt_kwh_vat": 8.83
         },
         {
-          "valid_time": "2026-11-04T09:30:00+02:00",
-          "price_snt_kwh_vat": 1.79
+          "valid_time": "2026-11-28T09:30:00+02:00",
+          "price_snt_kwh_vat": 9.17
         },
         {
-          "valid_time": "2026-11-04T09:45:00+02:00",
-          "price_snt_kwh_vat": 1.76
+          "valid_time": "2026-11-28T09:45:00+02:00",
+          "price_snt_kwh_vat": 11.17
         },
         {
-          "valid_time": "2026-11-04T10:00:00+02:00",
-          "price_snt_kwh_vat": 1.73
+          "valid_time": "2026-11-28T10:00:00+02:00",
+          "price_snt_kwh_vat": 9.4
         },
         {
-          "valid_time": "2026-11-04T10:15:00+02:00",
-          "price_snt_kwh_vat": 1.65
+          "valid_time": "2026-11-28T10:15:00+02:00",
+          "price_snt_kwh_vat": 9.45
         },
         {
-          "valid_time": "2026-11-04T10:30:00+02:00",
-          "price_snt_kwh_vat": 1.6
+          "valid_time": "2026-11-28T10:30:00+02:00",
+          "price_snt_kwh_vat": 10.01
         },
         {
-          "valid_time": "2026-11-04T10:45:00+02:00",
-          "price_snt_kwh_vat": 1.3
+          "valid_time": "2026-11-28T10:45:00+02:00",
+          "price_snt_kwh_vat": 11.29
         },
         {
-          "valid_time": "2026-11-04T11:00:00+02:00",
-          "price_snt_kwh_vat": 1.45
+          "valid_time": "2026-11-28T11:00:00+02:00",
+          "price_snt_kwh_vat": 12.2
         },
         {
-          "valid_time": "2026-11-04T11:15:00+02:00",
-          "price_snt_kwh_vat": 1.27
+          "valid_time": "2026-11-28T11:15:00+02:00",
+          "price_snt_kwh_vat": 11.63
         },
         {
-          "valid_time": "2026-11-04T11:30:00+02:00",
-          "price_snt_kwh_vat": 1.37
+          "valid_time": "2026-11-28T11:30:00+02:00",
+          "price_snt_kwh_vat": 14.35
         },
         {
-          "valid_time": "2026-11-04T11:45:00+02:00",
-          "price_snt_kwh_vat": 1.12
+          "valid_time": "2026-11-28T11:45:00+02:00",
+          "price_snt_kwh_vat": 12.56
         },
         {
-          "valid_time": "2026-11-04T12:00:00+02:00",
-          "price_snt_kwh_vat": 1.47
+          "valid_time": "2026-11-28T12:00:00+02:00",
+          "price_snt_kwh_vat": 12.57
         },
         {
-          "valid_time": "2026-11-04T12:15:00+02:00",
-          "price_snt_kwh_vat": 1.48
+          "valid_time": "2026-11-28T12:15:00+02:00",
+          "price_snt_kwh_vat": 12.85
         },
         {
-          "valid_time": "2026-11-04T12:30:00+02:00",
-          "price_snt_kwh_vat": 1.46
+          "valid_time": "2026-11-28T12:30:00+02:00",
+          "price_snt_kwh_vat": 12.46
         },
         {
-          "valid_time": "2026-11-04T12:45:00+02:00",
-          "price_snt_kwh_vat": 1.49
+          "valid_time": "2026-11-28T12:45:00+02:00",
+          "price_snt_kwh_vat": 13.26
         },
         {
-          "valid_time": "2026-11-04T13:00:00+02:00",
-          "price_snt_kwh_vat": 1.5
+          "valid_time": "2026-11-28T13:00:00+02:00",
+          "price_snt_kwh_vat": 9.47
         },
         {
-          "valid_time": "2026-11-04T13:15:00+02:00",
-          "price_snt_kwh_vat": 1.44
+          "valid_time": "2026-11-28T13:15:00+02:00",
+          "price_snt_kwh_vat": 9.91
         },
         {
-          "valid_time": "2026-11-04T13:30:00+02:00",
-          "price_snt_kwh_vat": 1.48
+          "valid_time": "2026-11-28T13:30:00+02:00",
+          "price_snt_kwh_vat": 12.9
         },
         {
-          "valid_time": "2026-11-04T13:45:00+02:00",
-          "price_snt_kwh_vat": 1.5
+          "valid_time": "2026-11-28T13:45:00+02:00",
+          "price_snt_kwh_vat": 15.36
         },
         {
-          "valid_time": "2026-11-04T14:00:00+02:00",
-          "price_snt_kwh_vat": 1.39
+          "valid_time": "2026-11-28T14:00:00+02:00",
+          "price_snt_kwh_vat": 9.36
         },
         {
-          "valid_time": "2026-11-04T14:15:00+02:00",
-          "price_snt_kwh_vat": 1.25
+          "valid_time": "2026-11-28T14:15:00+02:00",
+          "price_snt_kwh_vat": 9.85
         },
         {
-          "valid_time": "2026-11-04T14:30:00+02:00",
-          "price_snt_kwh_vat": 1.25
+          "valid_time": "2026-11-28T14:30:00+02:00",
+          "price_snt_kwh_vat": 12.76
         },
         {
-          "valid_time": "2026-11-04T14:45:00+02:00",
-          "price_snt_kwh_vat": 1.25
+          "valid_time": "2026-11-28T14:45:00+02:00",
+          "price_snt_kwh_vat": 16.96
         },
         {
-          "valid_time": "2026-11-04T15:00:00+02:00",
-          "price_snt_kwh_vat": 1.25
+          "valid_time": "2026-11-28T15:00:00+02:00",
+          "price_snt_kwh_vat": 9.44
         },
         {
-          "valid_time": "2026-11-04T15:15:00+02:00",
-          "price_snt_kwh_vat": 1.21
+          "valid_time": "2026-11-28T15:15:00+02:00",
+          "price_snt_kwh_vat": 9.85
         },
         {
-          "valid_time": "2026-11-04T15:30:00+02:00",
-          "price_snt_kwh_vat": 1.24
+          "valid_time": "2026-11-28T15:30:00+02:00",
+          "price_snt_kwh_vat": 15.48
         },
         {
-          "valid_time": "2026-11-04T15:45:00+02:00",
-          "price_snt_kwh_vat": 1.25
+          "valid_time": "2026-11-28T15:45:00+02:00",
+          "price_snt_kwh_vat": 18.77
         },
         {
-          "valid_time": "2026-11-04T16:00:00+02:00",
-          "price_snt_kwh_vat": 1.57
+          "valid_time": "2026-11-28T16:00:00+02:00",
+          "price_snt_kwh_vat": 9.94
         },
         {
-          "valid_time": "2026-11-04T16:15:00+02:00",
-          "price_snt_kwh_vat": 1.56
+          "valid_time": "2026-11-28T16:15:00+02:00",
+          "price_snt_kwh_vat": 10.84
         },
         {
-          "valid_time": "2026-11-04T16:30:00+02:00",
-          "price_snt_kwh_vat": 1.58
+          "valid_time": "2026-11-28T16:30:00+02:00",
+          "price_snt_kwh_vat": 17.04
         },
         {
-          "valid_time": "2026-11-04T16:45:00+02:00",
-          "price_snt_kwh_vat": 1.58
+          "valid_time": "2026-11-28T16:45:00+02:00",
+          "price_snt_kwh_vat": 18.58
         },
         {
-          "valid_time": "2026-11-04T17:00:00+02:00",
-          "price_snt_kwh_vat": 1.62
+          "valid_time": "2026-11-28T17:00:00+02:00",
+          "price_snt_kwh_vat": 12.56
         },
         {
-          "valid_time": "2026-11-04T17:15:00+02:00",
-          "price_snt_kwh_vat": 1.63
+          "valid_time": "2026-11-28T17:15:00+02:00",
+          "price_snt_kwh_vat": 13.74
         },
         {
-          "valid_time": "2026-11-04T17:30:00+02:00",
-          "price_snt_kwh_vat": 1.64
+          "valid_time": "2026-11-28T17:30:00+02:00",
+          "price_snt_kwh_vat": 17.18
         },
         {
-          "valid_time": "2026-11-04T17:45:00+02:00",
-          "price_snt_kwh_vat": 1.64
+          "valid_time": "2026-11-28T17:45:00+02:00",
+          "price_snt_kwh_vat": 17.71
         },
         {
-          "valid_time": "2026-11-04T18:00:00+02:00",
-          "price_snt_kwh_vat": 1.66
+          "valid_time": "2026-11-28T18:00:00+02:00",
+          "price_snt_kwh_vat": 11.33
         },
         {
-          "valid_time": "2026-11-04T18:15:00+02:00",
-          "price_snt_kwh_vat": 1.68
+          "valid_time": "2026-11-28T18:15:00+02:00",
+          "price_snt_kwh_vat": 13.76
         },
         {
-          "valid_time": "2026-11-04T18:30:00+02:00",
-          "price_snt_kwh_vat": 1.65
+          "valid_time": "2026-11-28T18:30:00+02:00",
+          "price_snt_kwh_vat": 18.15
         },
         {
-          "valid_time": "2026-11-04T18:45:00+02:00",
-          "price_snt_kwh_vat": 1.59
+          "valid_time": "2026-11-28T18:45:00+02:00",
+          "price_snt_kwh_vat": 18.82
         },
         {
-          "valid_time": "2026-11-04T19:00:00+02:00",
-          "price_snt_kwh_vat": 1.68
+          "valid_time": "2026-11-28T19:00:00+02:00",
+          "price_snt_kwh_vat": 17.21
         },
         {
-          "valid_time": "2026-11-04T19:15:00+02:00",
-          "price_snt_kwh_vat": 1.59
+          "valid_time": "2026-11-28T19:15:00+02:00",
+          "price_snt_kwh_vat": 16.87
         },
         {
-          "valid_time": "2026-11-04T19:30:00+02:00",
-          "price_snt_kwh_vat": 1.52
+          "valid_time": "2026-11-28T19:30:00+02:00",
+          "price_snt_kwh_vat": 14.89
         },
         {
-          "valid_time": "2026-11-04T19:45:00+02:00",
-          "price_snt_kwh_vat": 1.38
+          "valid_time": "2026-11-28T19:45:00+02:00",
+          "price_snt_kwh_vat": 11.53
         },
         {
-          "valid_time": "2026-11-04T20:00:00+02:00",
-          "price_snt_kwh_vat": 1.25
+          "valid_time": "2026-11-28T20:00:00+02:00",
+          "price_snt_kwh_vat": 16.23
         },
         {
-          "valid_time": "2026-11-04T20:15:00+02:00",
-          "price_snt_kwh_vat": 1.04
+          "valid_time": "2026-11-28T20:15:00+02:00",
+          "price_snt_kwh_vat": 15.76
         },
         {
-          "valid_time": "2026-11-04T20:30:00+02:00",
-          "price_snt_kwh_vat": 1.0
+          "valid_time": "2026-11-28T20:30:00+02:00",
+          "price_snt_kwh_vat": 11.29
         },
         {
-          "valid_time": "2026-11-04T20:45:00+02:00",
-          "price_snt_kwh_vat": 0.97
+          "valid_time": "2026-11-28T20:45:00+02:00",
+          "price_snt_kwh_vat": 10.45
         },
         {
-          "valid_time": "2026-11-04T21:00:00+02:00",
-          "price_snt_kwh_vat": 0.64
+          "valid_time": "2026-11-28T21:00:00+02:00",
+          "price_snt_kwh_vat": 15.71
         },
         {
-          "valid_time": "2026-11-04T21:15:00+02:00",
-          "price_snt_kwh_vat": 0.63
+          "valid_time": "2026-11-28T21:15:00+02:00",
+          "price_snt_kwh_vat": 13.85
         },
         {
-          "valid_time": "2026-11-04T21:30:00+02:00",
-          "price_snt_kwh_vat": 0.61
+          "valid_time": "2026-11-28T21:30:00+02:00",
+          "price_snt_kwh_vat": 11.29
         },
         {
-          "valid_time": "2026-11-04T21:45:00+02:00",
-          "price_snt_kwh_vat": 0.5
+          "valid_time": "2026-11-28T21:45:00+02:00",
+          "price_snt_kwh_vat": 10.33
         },
         {
-          "valid_time": "2026-11-04T22:00:00+02:00",
-          "price_snt_kwh_vat": 0.61
+          "valid_time": "2026-11-28T22:00:00+02:00",
+          "price_snt_kwh_vat": 10.93
         },
         {
-          "valid_time": "2026-11-04T22:15:00+02:00",
-          "price_snt_kwh_vat": 0.61
+          "valid_time": "2026-11-28T22:15:00+02:00",
+          "price_snt_kwh_vat": 13.62
         },
         {
-          "valid_time": "2026-11-04T22:30:00+02:00",
-          "price_snt_kwh_vat": 0.6
+          "valid_time": "2026-11-28T22:30:00+02:00",
+          "price_snt_kwh_vat": 13.66
         },
         {
-          "valid_time": "2026-11-04T22:45:00+02:00",
-          "price_snt_kwh_vat": 0.57
+          "valid_time": "2026-11-28T22:45:00+02:00",
+          "price_snt_kwh_vat": 12.13
         },
         {
-          "valid_time": "2026-11-04T23:00:00+02:00",
-          "price_snt_kwh_vat": 0.44
+          "valid_time": "2026-11-28T23:00:00+02:00",
+          "price_snt_kwh_vat": 12.23
         },
         {
-          "valid_time": "2026-11-04T23:15:00+02:00",
-          "price_snt_kwh_vat": 0.35
+          "valid_time": "2026-11-28T23:15:00+02:00",
+          "price_snt_kwh_vat": 10.38
         },
         {
-          "valid_time": "2026-11-04T23:30:00+02:00",
-          "price_snt_kwh_vat": 0.32
+          "valid_time": "2026-11-28T23:30:00+02:00",
+          "price_snt_kwh_vat": 8.45
         },
         {
-          "valid_time": "2026-11-04T23:45:00+02:00",
-          "price_snt_kwh_vat": 0.32
+          "valid_time": "2026-11-28T23:45:00+02:00",
+          "price_snt_kwh_vat": 7.31
         }
       ],
       "observations": 96,
-      "price_run_issue_time": "2026-11-03T14:16:56+00:00"
+      "price_run_issue_time": "2026-11-28T14:17:10+00:00"
+    },
+    {
+      "date": "2026-11-29",
+      "d_plus": 1,
+      "value_type": "day_ahead",
+      "published": true,
+      "mean_snt_kwh_vat": 6.85,
+      "min_snt_kwh_vat": 5.01,
+      "max_snt_kwh_vat": 10.98,
+      "min_price_detail": {
+        "price_snt_kwh_vat": 5.01,
+        "valid_time": "2026-11-29T01:45:00+02:00",
+        "window": "01:45–02:00",
+        "resolution_minutes": 15
+      },
+      "max_price_detail": {
+        "price_snt_kwh_vat": 10.98,
+        "valid_time": "2026-11-29T00:00:00+02:00",
+        "window": "00:00–00:15",
+        "resolution_minutes": 15
+      },
+      "price_resolution_minutes": 15,
+      "cheapest_3h": {
+        "window": "03:30–06:30",
+        "mean_snt_kwh_vat": 5.95
+      },
+      "expensive_3h": {
+        "window": "14:30–17:30",
+        "mean_snt_kwh_vat": 8.66
+      },
+      "cheapest_hour": {
+        "hour": 1,
+        "valid_time": "2026-11-29T01:00:00+02:00",
+        "price_snt_kwh_vat": 5.74
+      },
+      "expensive_hour": {
+        "hour": 15,
+        "valid_time": "2026-11-29T15:00:00+02:00",
+        "price_snt_kwh_vat": 8.74
+      },
+      "hourly": [
+        {
+          "hour": 0,
+          "valid_time": "2026-11-29T00:00:00+02:00",
+          "price_snt_kwh_vat": 8.43
+        },
+        {
+          "hour": 1,
+          "valid_time": "2026-11-29T01:00:00+02:00",
+          "price_snt_kwh_vat": 5.74
+        },
+        {
+          "hour": 2,
+          "valid_time": "2026-11-29T02:00:00+02:00",
+          "price_snt_kwh_vat": 6.37
+        },
+        {
+          "hour": 3,
+          "valid_time": "2026-11-29T03:00:00+02:00",
+          "price_snt_kwh_vat": 5.96
+        },
+        {
+          "hour": 4,
+          "valid_time": "2026-11-29T04:00:00+02:00",
+          "price_snt_kwh_vat": 6.06
+        },
+        {
+          "hour": 5,
+          "valid_time": "2026-11-29T05:00:00+02:00",
+          "price_snt_kwh_vat": 6.0
+        },
+        {
+          "hour": 6,
+          "valid_time": "2026-11-29T06:00:00+02:00",
+          "price_snt_kwh_vat": 6.07
+        },
+        {
+          "hour": 7,
+          "valid_time": "2026-11-29T07:00:00+02:00",
+          "price_snt_kwh_vat": 6.33
+        },
+        {
+          "hour": 8,
+          "valid_time": "2026-11-29T08:00:00+02:00",
+          "price_snt_kwh_vat": 6.35
+        },
+        {
+          "hour": 9,
+          "valid_time": "2026-11-29T09:00:00+02:00",
+          "price_snt_kwh_vat": 6.26
+        },
+        {
+          "hour": 10,
+          "valid_time": "2026-11-29T10:00:00+02:00",
+          "price_snt_kwh_vat": 6.78
+        },
+        {
+          "hour": 11,
+          "valid_time": "2026-11-29T11:00:00+02:00",
+          "price_snt_kwh_vat": 7.07
+        },
+        {
+          "hour": 12,
+          "valid_time": "2026-11-29T12:00:00+02:00",
+          "price_snt_kwh_vat": 7.22
+        },
+        {
+          "hour": 13,
+          "valid_time": "2026-11-29T13:00:00+02:00",
+          "price_snt_kwh_vat": 7.57
+        },
+        {
+          "hour": 14,
+          "valid_time": "2026-11-29T14:00:00+02:00",
+          "price_snt_kwh_vat": 8.11
+        },
+        {
+          "hour": 15,
+          "valid_time": "2026-11-29T15:00:00+02:00",
+          "price_snt_kwh_vat": 8.74
+        },
+        {
+          "hour": 16,
+          "valid_time": "2026-11-29T16:00:00+02:00",
+          "price_snt_kwh_vat": 8.51
+        },
+        {
+          "hour": 17,
+          "valid_time": "2026-11-29T17:00:00+02:00",
+          "price_snt_kwh_vat": 8.41
+        },
+        {
+          "hour": 18,
+          "valid_time": "2026-11-29T18:00:00+02:00",
+          "price_snt_kwh_vat": 7.53
+        },
+        {
+          "hour": 19,
+          "valid_time": "2026-11-29T19:00:00+02:00",
+          "price_snt_kwh_vat": 6.43
+        },
+        {
+          "hour": 20,
+          "valid_time": "2026-11-29T20:00:00+02:00",
+          "price_snt_kwh_vat": 6.41
+        },
+        {
+          "hour": 21,
+          "valid_time": "2026-11-29T21:00:00+02:00",
+          "price_snt_kwh_vat": 6.14
+        },
+        {
+          "hour": 22,
+          "valid_time": "2026-11-29T22:00:00+02:00",
+          "price_snt_kwh_vat": 6.08
+        },
+        {
+          "hour": 23,
+          "valid_time": "2026-11-29T23:00:00+02:00",
+          "price_snt_kwh_vat": 5.76
+        }
+      ],
+      "resolution_prices": [
+        {
+          "valid_time": "2026-11-29T00:00:00+02:00",
+          "price_snt_kwh_vat": 10.98
+        },
+        {
+          "valid_time": "2026-11-29T00:15:00+02:00",
+          "price_snt_kwh_vat": 8.65
+        },
+        {
+          "valid_time": "2026-11-29T00:30:00+02:00",
+          "price_snt_kwh_vat": 7.45
+        },
+        {
+          "valid_time": "2026-11-29T00:45:00+02:00",
+          "price_snt_kwh_vat": 6.65
+        },
+        {
+          "valid_time": "2026-11-29T01:00:00+02:00",
+          "price_snt_kwh_vat": 6.27
+        },
+        {
+          "valid_time": "2026-11-29T01:15:00+02:00",
+          "price_snt_kwh_vat": 6.27
+        },
+        {
+          "valid_time": "2026-11-29T01:30:00+02:00",
+          "price_snt_kwh_vat": 5.4
+        },
+        {
+          "valid_time": "2026-11-29T01:45:00+02:00",
+          "price_snt_kwh_vat": 5.01
+        },
+        {
+          "valid_time": "2026-11-29T02:00:00+02:00",
+          "price_snt_kwh_vat": 6.65
+        },
+        {
+          "valid_time": "2026-11-29T02:15:00+02:00",
+          "price_snt_kwh_vat": 6.28
+        },
+        {
+          "valid_time": "2026-11-29T02:30:00+02:00",
+          "price_snt_kwh_vat": 6.28
+        },
+        {
+          "valid_time": "2026-11-29T02:45:00+02:00",
+          "price_snt_kwh_vat": 6.27
+        },
+        {
+          "valid_time": "2026-11-29T03:00:00+02:00",
+          "price_snt_kwh_vat": 6.27
+        },
+        {
+          "valid_time": "2026-11-29T03:15:00+02:00",
+          "price_snt_kwh_vat": 6.17
+        },
+        {
+          "valid_time": "2026-11-29T03:30:00+02:00",
+          "price_snt_kwh_vat": 5.87
+        },
+        {
+          "valid_time": "2026-11-29T03:45:00+02:00",
+          "price_snt_kwh_vat": 5.51
+        },
+        {
+          "valid_time": "2026-11-29T04:00:00+02:00",
+          "price_snt_kwh_vat": 6.27
+        },
+        {
+          "valid_time": "2026-11-29T04:15:00+02:00",
+          "price_snt_kwh_vat": 6.25
+        },
+        {
+          "valid_time": "2026-11-29T04:30:00+02:00",
+          "price_snt_kwh_vat": 6.02
+        },
+        {
+          "valid_time": "2026-11-29T04:45:00+02:00",
+          "price_snt_kwh_vat": 5.7
+        },
+        {
+          "valid_time": "2026-11-29T05:00:00+02:00",
+          "price_snt_kwh_vat": 6.02
+        },
+        {
+          "valid_time": "2026-11-29T05:15:00+02:00",
+          "price_snt_kwh_vat": 5.79
+        },
+        {
+          "valid_time": "2026-11-29T05:30:00+02:00",
+          "price_snt_kwh_vat": 6.07
+        },
+        {
+          "valid_time": "2026-11-29T05:45:00+02:00",
+          "price_snt_kwh_vat": 6.12
+        },
+        {
+          "valid_time": "2026-11-29T06:00:00+02:00",
+          "price_snt_kwh_vat": 5.7
+        },
+        {
+          "valid_time": "2026-11-29T06:15:00+02:00",
+          "price_snt_kwh_vat": 6.03
+        },
+        {
+          "valid_time": "2026-11-29T06:30:00+02:00",
+          "price_snt_kwh_vat": 6.27
+        },
+        {
+          "valid_time": "2026-11-29T06:45:00+02:00",
+          "price_snt_kwh_vat": 6.27
+        },
+        {
+          "valid_time": "2026-11-29T07:00:00+02:00",
+          "price_snt_kwh_vat": 6.28
+        },
+        {
+          "valid_time": "2026-11-29T07:15:00+02:00",
+          "price_snt_kwh_vat": 6.28
+        },
+        {
+          "valid_time": "2026-11-29T07:30:00+02:00",
+          "price_snt_kwh_vat": 6.28
+        },
+        {
+          "valid_time": "2026-11-29T07:45:00+02:00",
+          "price_snt_kwh_vat": 6.49
+        },
+        {
+          "valid_time": "2026-11-29T08:00:00+02:00",
+          "price_snt_kwh_vat": 6.28
+        },
+        {
+          "valid_time": "2026-11-29T08:15:00+02:00",
+          "price_snt_kwh_vat": 6.28
+        },
+        {
+          "valid_time": "2026-11-29T08:30:00+02:00",
+          "price_snt_kwh_vat": 6.29
+        },
+        {
+          "valid_time": "2026-11-29T08:45:00+02:00",
+          "price_snt_kwh_vat": 6.55
+        },
+        {
+          "valid_time": "2026-11-29T09:00:00+02:00",
+          "price_snt_kwh_vat": 6.22
+        },
+        {
+          "valid_time": "2026-11-29T09:15:00+02:00",
+          "price_snt_kwh_vat": 6.27
+        },
+        {
+          "valid_time": "2026-11-29T09:30:00+02:00",
+          "price_snt_kwh_vat": 6.28
+        },
+        {
+          "valid_time": "2026-11-29T09:45:00+02:00",
+          "price_snt_kwh_vat": 6.28
+        },
+        {
+          "valid_time": "2026-11-29T10:00:00+02:00",
+          "price_snt_kwh_vat": 6.28
+        },
+        {
+          "valid_time": "2026-11-29T10:15:00+02:00",
+          "price_snt_kwh_vat": 6.52
+        },
+        {
+          "valid_time": "2026-11-29T10:30:00+02:00",
+          "price_snt_kwh_vat": 6.94
+        },
+        {
+          "valid_time": "2026-11-29T10:45:00+02:00",
+          "price_snt_kwh_vat": 7.37
+        },
+        {
+          "valid_time": "2026-11-29T11:00:00+02:00",
+          "price_snt_kwh_vat": 6.81
+        },
+        {
+          "valid_time": "2026-11-29T11:15:00+02:00",
+          "price_snt_kwh_vat": 7.03
+        },
+        {
+          "valid_time": "2026-11-29T11:30:00+02:00",
+          "price_snt_kwh_vat": 7.21
+        },
+        {
+          "valid_time": "2026-11-29T11:45:00+02:00",
+          "price_snt_kwh_vat": 7.23
+        },
+        {
+          "valid_time": "2026-11-29T12:00:00+02:00",
+          "price_snt_kwh_vat": 6.96
+        },
+        {
+          "valid_time": "2026-11-29T12:15:00+02:00",
+          "price_snt_kwh_vat": 7.25
+        },
+        {
+          "valid_time": "2026-11-29T12:30:00+02:00",
+          "price_snt_kwh_vat": 7.3
+        },
+        {
+          "valid_time": "2026-11-29T12:45:00+02:00",
+          "price_snt_kwh_vat": 7.37
+        },
+        {
+          "valid_time": "2026-11-29T13:00:00+02:00",
+          "price_snt_kwh_vat": 7.63
+        },
+        {
+          "valid_time": "2026-11-29T13:15:00+02:00",
+          "price_snt_kwh_vat": 7.6
+        },
+        {
+          "valid_time": "2026-11-29T13:30:00+02:00",
+          "price_snt_kwh_vat": 7.53
+        },
+        {
+          "valid_time": "2026-11-29T13:45:00+02:00",
+          "price_snt_kwh_vat": 7.53
+        },
+        {
+          "valid_time": "2026-11-29T14:00:00+02:00",
+          "price_snt_kwh_vat": 8.01
+        },
+        {
+          "valid_time": "2026-11-29T14:15:00+02:00",
+          "price_snt_kwh_vat": 7.95
+        },
+        {
+          "valid_time": "2026-11-29T14:30:00+02:00",
+          "price_snt_kwh_vat": 8.26
+        },
+        {
+          "valid_time": "2026-11-29T14:45:00+02:00",
+          "price_snt_kwh_vat": 8.23
+        },
+        {
+          "valid_time": "2026-11-29T15:00:00+02:00",
+          "price_snt_kwh_vat": 8.63
+        },
+        {
+          "valid_time": "2026-11-29T15:15:00+02:00",
+          "price_snt_kwh_vat": 8.71
+        },
+        {
+          "valid_time": "2026-11-29T15:30:00+02:00",
+          "price_snt_kwh_vat": 8.75
+        },
+        {
+          "valid_time": "2026-11-29T15:45:00+02:00",
+          "price_snt_kwh_vat": 8.86
+        },
+        {
+          "valid_time": "2026-11-29T16:00:00+02:00",
+          "price_snt_kwh_vat": 7.53
+        },
+        {
+          "valid_time": "2026-11-29T16:15:00+02:00",
+          "price_snt_kwh_vat": 7.94
+        },
+        {
+          "valid_time": "2026-11-29T16:30:00+02:00",
+          "price_snt_kwh_vat": 8.98
+        },
+        {
+          "valid_time": "2026-11-29T16:45:00+02:00",
+          "price_snt_kwh_vat": 9.6
+        },
+        {
+          "valid_time": "2026-11-29T17:00:00+02:00",
+          "price_snt_kwh_vat": 9.58
+        },
+        {
+          "valid_time": "2026-11-29T17:15:00+02:00",
+          "price_snt_kwh_vat": 8.8
+        },
+        {
+          "valid_time": "2026-11-29T17:30:00+02:00",
+          "price_snt_kwh_vat": 7.72
+        },
+        {
+          "valid_time": "2026-11-29T17:45:00+02:00",
+          "price_snt_kwh_vat": 7.53
+        },
+        {
+          "valid_time": "2026-11-29T18:00:00+02:00",
+          "price_snt_kwh_vat": 8.33
+        },
+        {
+          "valid_time": "2026-11-29T18:15:00+02:00",
+          "price_snt_kwh_vat": 7.75
+        },
+        {
+          "valid_time": "2026-11-29T18:30:00+02:00",
+          "price_snt_kwh_vat": 7.3
+        },
+        {
+          "valid_time": "2026-11-29T18:45:00+02:00",
+          "price_snt_kwh_vat": 6.75
+        },
+        {
+          "valid_time": "2026-11-29T19:00:00+02:00",
+          "price_snt_kwh_vat": 6.93
+        },
+        {
+          "valid_time": "2026-11-29T19:15:00+02:00",
+          "price_snt_kwh_vat": 6.28
+        },
+        {
+          "valid_time": "2026-11-29T19:30:00+02:00",
+          "price_snt_kwh_vat": 6.27
+        },
+        {
+          "valid_time": "2026-11-29T19:45:00+02:00",
+          "price_snt_kwh_vat": 6.23
+        },
+        {
+          "valid_time": "2026-11-29T20:00:00+02:00",
+          "price_snt_kwh_vat": 7.1
+        },
+        {
+          "valid_time": "2026-11-29T20:15:00+02:00",
+          "price_snt_kwh_vat": 6.38
+        },
+        {
+          "valid_time": "2026-11-29T20:30:00+02:00",
+          "price_snt_kwh_vat": 6.27
+        },
+        {
+          "valid_time": "2026-11-29T20:45:00+02:00",
+          "price_snt_kwh_vat": 5.9
+        },
+        {
+          "valid_time": "2026-11-29T21:00:00+02:00",
+          "price_snt_kwh_vat": 6.27
+        },
+        {
+          "valid_time": "2026-11-29T21:15:00+02:00",
+          "price_snt_kwh_vat": 6.27
+        },
+        {
+          "valid_time": "2026-11-29T21:30:00+02:00",
+          "price_snt_kwh_vat": 6.13
+        },
+        {
+          "valid_time": "2026-11-29T21:45:00+02:00",
+          "price_snt_kwh_vat": 5.89
+        },
+        {
+          "valid_time": "2026-11-29T22:00:00+02:00",
+          "price_snt_kwh_vat": 5.5
+        },
+        {
+          "valid_time": "2026-11-29T22:15:00+02:00",
+          "price_snt_kwh_vat": 6.27
+        },
+        {
+          "valid_time": "2026-11-29T22:30:00+02:00",
+          "price_snt_kwh_vat": 6.27
+        },
+        {
+          "valid_time": "2026-11-29T22:45:00+02:00",
+          "price_snt_kwh_vat": 6.27
+        },
+        {
+          "valid_time": "2026-11-29T23:00:00+02:00",
+          "price_snt_kwh_vat": 6.27
+        },
+        {
+          "valid_time": "2026-11-29T23:15:00+02:00",
+          "price_snt_kwh_vat": 6.27
+        },
+        {
+          "valid_time": "2026-11-29T23:30:00+02:00",
+          "price_snt_kwh_vat": 5.5
+        },
+        {
+          "valid_time": "2026-11-29T23:45:00+02:00",
+          "price_snt_kwh_vat": 5.01
+        }
+      ],
+      "observations": 96,
+      "price_run_issue_time": "2026-11-28T14:17:10+00:00"
     }
   ],
   "days": [
     {
-      "date": "2026-11-05",
+      "date": "2026-11-30",
       "d_plus": 2,
       "value_type": "forecast",
-      "p10_snt_kwh_vat": 1.69,
-      "p50_snt_kwh_vat": 4.48,
-      "p90_snt_kwh_vat": 7.61,
-      "baseline_snt_kwh_vat": 2.6,
+      "p10_snt_kwh_vat": 4.74,
+      "p50_snt_kwh_vat": 7.68,
+      "p90_snt_kwh_vat": 10.45,
+      "baseline_snt_kwh_vat": 6.85,
       "cheapest_3h": "02:00-05:00",
-      "expensive_3h": "18:00-21:00",
+      "expensive_3h": "17:00-20:00",
       "risk": "kohtalainen",
       "uncertainty": {
-        "weather_component_snt_kwh": 1.1,
-        "model_component_snt_kwh": 1.86,
-        "half_width_snt_kwh": 2.96
+        "weather_component_snt_kwh": 1.07,
+        "model_component_snt_kwh": 1.79,
+        "half_width_snt_kwh": 2.86
       },
       "diagnostics": {
         "p10_price": {
-          "value": 1.69,
+          "value": 4.74,
           "unit": "snt/kWh",
           "note": "paivaennuste"
         },
         "p50_price": {
-          "value": 4.48,
+          "value": 7.68,
           "unit": "snt/kWh",
           "note": "paivaennuste"
         },
         "p90_price": {
-          "value": 7.61,
+          "value": 10.45,
           "unit": "snt/kWh",
           "note": "paivaennuste"
         },
         "baseline_price": {
-          "value": 2.6,
+          "value": 6.85,
           "unit": "snt/kWh",
           "note": "baseline"
         },
         "consumption_forecast": {
-          "value": 10368.16,
+          "value": 11626.66,
           "unit": "MW",
           "note": "paivakeskiarvo"
         },
         "wind_forecast": {
-          "value": 6282.3,
+          "value": 4351.13,
           "unit": "MW",
           "note": "paivakeskiarvo"
         },
         "solar_forecast": {
-          "value": 58.0,
+          "value": 4.07,
           "unit": "MW",
           "note": "paivakeskiarvo"
         },
         "production_forecast": {
-          "value": 2155.25,
+          "value": 2038.58,
           "unit": "MW",
           "note": "paivakeskiarvo"
         },
         "residual_load": {
-          "value": 4027.87,
+          "value": 7271.47,
           "unit": "MW",
           "note": "kulutus-tuuli-aurinko"
         },
         "net_import_need": {
-          "value": 8212.91,
+          "value": 9588.08,
           "unit": "MW",
           "note": "kulutus-tuotanto"
         },
         "temperature": {
-          "value": 5.34,
+          "value": 2.28,
           "unit": "C",
           "note": "paivakeskiarvo"
         },
         "wind_100m": {
-          "value": 10.2,
+          "value": 7.89,
           "unit": "m/s",
           "note": "paivakeskiarvo"
         },
         "wind_uncertainty": {
-          "value": 2.91,
+          "value": 2.97,
           "unit": "m/s",
           "note": "ensemble spread"
         },
         "driver_anchor_eur_mwh": {
-          "value": 20.67,
+          "value": 54.56,
           "unit": "",
           "note": "forecast_engine driver"
         },
         "driver_neighbor_context_eur_mwh": {
-          "value": 15.0,
+          "value": 6.48,
           "unit": "",
           "note": "forecast_engine driver"
         },
         "driver_avg_load_mw": {
-          "value": 10352.0,
+          "value": 11672.0,
           "unit": "",
           "note": "forecast_engine driver"
         },
         "driver_avg_wind_mw": {
-          "value": 6485.0,
+          "value": 4489.0,
           "unit": "",
           "note": "forecast_engine driver"
         },
         "driver_avg_net_load_mw": {
-          "value": 3809.0,
+          "value": 7179.0,
           "unit": "",
           "note": "forecast_engine driver"
         }
       },
       "change_from_previous": {
-        "old": 15.52,
-        "new": 4.48,
-        "delta": -11.05
+        "old": 7.83,
+        "new": 7.68,
+        "delta": -0.15
       }
     },
     {
-      "date": "2026-11-06",
+      "date": "2026-12-01",
       "d_plus": 3,
       "value_type": "forecast",
-      "p10_snt_kwh_vat": 3.21,
-      "p50_snt_kwh_vat": 7.06,
-      "p90_snt_kwh_vat": 10.3,
-      "baseline_snt_kwh_vat": 2.6,
-      "cheapest_3h": "00:00-03:00",
-      "expensive_3h": "08:00-11:00",
-      "risk": "kohtalainen",
+      "p10_snt_kwh_vat": 3.33,
+      "p50_snt_kwh_vat": 7.55,
+      "p90_snt_kwh_vat": 11.5,
+      "baseline_snt_kwh_vat": 6.85,
+      "cheapest_3h": "03:00-06:00",
+      "expensive_3h": "09:00-12:00",
+      "risk": "korkea",
       "uncertainty": {
-        "weather_component_snt_kwh": 1.5,
-        "model_component_snt_kwh": 2.04,
-        "half_width_snt_kwh": 3.55
+        "weather_component_snt_kwh": 1.79,
+        "model_component_snt_kwh": 2.3,
+        "half_width_snt_kwh": 4.09
       },
       "diagnostics": {
         "p10_price": {
-          "value": 3.21,
+          "value": 3.33,
           "unit": "snt/kWh",
           "note": "paivaennuste"
         },
         "p50_price": {
-          "value": 7.06,
+          "value": 7.55,
           "unit": "snt/kWh",
           "note": "paivaennuste"
         },
         "p90_price": {
-          "value": 10.3,
+          "value": 11.5,
           "unit": "snt/kWh",
           "note": "paivaennuste"
         },
         "baseline_price": {
-          "value": 2.6,
+          "value": 6.85,
           "unit": "snt/kWh",
           "note": "baseline"
         },
         "consumption_forecast": {
-          "value": 10389.86,
+          "value": 11326.79,
           "unit": "MW",
           "note": "paivakeskiarvo"
         },
         "wind_forecast": {
-          "value": 2963.84,
+          "value": 3977.07,
           "unit": "MW",
           "note": "paivakeskiarvo"
         },
         "solar_forecast": {
-          "value": 107.74,
+          "value": 3.58,
           "unit": "MW",
           "note": "paivakeskiarvo"
         },
         "production_forecast": {
-          "value": 931.55,
+          "value": 1117.23,
           "unit": "MW",
           "note": "paivakeskiarvo"
         },
         "residual_load": {
-          "value": 7318.28,
+          "value": 7346.15,
           "unit": "MW",
           "note": "kulutus-tuuli-aurinko"
         },
         "net_import_need": {
-          "value": 9458.31,
+          "value": 10209.56,
           "unit": "MW",
           "note": "kulutus-tuotanto"
         },
         "temperature": {
-          "value": 2.72,
-          "unit": "C",
-          "note": "paivakeskiarvo"
-        },
-        "wind_100m": {
-          "value": 6.44,
-          "unit": "m/s",
-          "note": "paivakeskiarvo"
-        },
-        "wind_uncertainty": {
-          "value": 3.75,
-          "unit": "m/s",
-          "note": "ensemble spread"
-        },
-        "driver_anchor_eur_mwh": {
-          "value": 20.67,
-          "unit": "",
-          "note": "forecast_engine driver"
-        },
-        "driver_neighbor_context_eur_mwh": {
-          "value": 15.0,
-          "unit": "",
-          "note": "forecast_engine driver"
-        },
-        "driver_avg_load_mw": {
-          "value": 10365.0,
-          "unit": "",
-          "note": "forecast_engine driver"
-        },
-        "driver_avg_wind_mw": {
-          "value": 3249.0,
-          "unit": "",
-          "note": "forecast_engine driver"
-        },
-        "driver_avg_net_load_mw": {
-          "value": 7047.0,
-          "unit": "",
-          "note": "forecast_engine driver"
-        }
-      },
-      "change_from_previous": {
-        "old": 17.58,
-        "new": 7.06,
-        "delta": -10.52
-      }
-    },
-    {
-      "date": "2026-11-07",
-      "d_plus": 4,
-      "value_type": "forecast",
-      "p10_snt_kwh_vat": -0.3,
-      "p50_snt_kwh_vat": 4.38,
-      "p90_snt_kwh_vat": 9.34,
-      "baseline_snt_kwh_vat": 2.6,
-      "cheapest_3h": "03:00-06:00",
-      "expensive_3h": "08:00-11:00",
-      "risk": "korkea",
-      "uncertainty": {
-        "weather_component_snt_kwh": 2.27,
-        "model_component_snt_kwh": 2.55,
-        "half_width_snt_kwh": 4.82
-      },
-      "diagnostics": {
-        "p10_price": {
-          "value": -0.3,
-          "unit": "snt/kWh",
-          "note": "paivaennuste"
-        },
-        "p50_price": {
-          "value": 4.38,
-          "unit": "snt/kWh",
-          "note": "paivaennuste"
-        },
-        "p90_price": {
-          "value": 9.34,
-          "unit": "snt/kWh",
-          "note": "paivaennuste"
-        },
-        "baseline_price": {
-          "value": 2.6,
-          "unit": "snt/kWh",
-          "note": "baseline"
-        },
-        "production_forecast": {
-          "value": 326.21,
-          "unit": "MW",
-          "note": "paivakeskiarvo"
-        },
-        "temperature": {
-          "value": 5.0,
-          "unit": "C",
-          "note": "paivakeskiarvo"
-        },
-        "wind_100m": {
-          "value": 9.07,
-          "unit": "m/s",
-          "note": "paivakeskiarvo"
-        },
-        "wind_uncertainty": {
-          "value": 4.41,
-          "unit": "m/s",
-          "note": "ensemble spread"
-        },
-        "driver_anchor_eur_mwh": {
-          "value": 20.67,
-          "unit": "",
-          "note": "forecast_engine driver"
-        },
-        "driver_neighbor_context_eur_mwh": {
-          "value": 15.0,
-          "unit": "",
-          "note": "forecast_engine driver"
-        },
-        "driver_avg_load_mw": {
-          "value": 10392.0,
-          "unit": "",
-          "note": "forecast_engine driver"
-        },
-        "driver_avg_wind_mw": {
-          "value": 6329.0,
-          "unit": "",
-          "note": "forecast_engine driver"
-        },
-        "driver_avg_net_load_mw": {
-          "value": 4013.0,
-          "unit": "",
-          "note": "forecast_engine driver"
-        }
-      },
-      "change_from_previous": {
-        "old": 16.14,
-        "new": 4.38,
-        "delta": -11.76
-      }
-    },
-    {
-      "date": "2026-11-08",
-      "d_plus": 5,
-      "value_type": "forecast",
-      "p10_snt_kwh_vat": -0.06,
-      "p50_snt_kwh_vat": 5.82,
-      "p90_snt_kwh_vat": 10.89,
-      "baseline_snt_kwh_vat": 2.6,
-      "cheapest_3h": "00:00-03:00",
-      "expensive_3h": "17:00-20:00",
-      "risk": "korkea",
-      "uncertainty": {
-        "weather_component_snt_kwh": 2.85,
-        "model_component_snt_kwh": 2.62,
-        "half_width_snt_kwh": 5.48
-      },
-      "diagnostics": {
-        "p10_price": {
-          "value": -0.06,
-          "unit": "snt/kWh",
-          "note": "paivaennuste"
-        },
-        "p50_price": {
-          "value": 5.82,
-          "unit": "snt/kWh",
-          "note": "paivaennuste"
-        },
-        "p90_price": {
-          "value": 10.89,
-          "unit": "snt/kWh",
-          "note": "paivaennuste"
-        },
-        "baseline_price": {
-          "value": 2.6,
-          "unit": "snt/kWh",
-          "note": "baseline"
-        },
-        "temperature": {
-          "value": 4.38,
+          "value": 2.99,
           "unit": "C",
           "note": "paivakeskiarvo"
         },
@@ -1848,620 +1987,793 @@
           "note": "paivakeskiarvo"
         },
         "wind_uncertainty": {
-          "value": 5.23,
+          "value": 4.33,
           "unit": "m/s",
           "note": "ensemble spread"
         },
         "driver_anchor_eur_mwh": {
-          "value": 20.67,
+          "value": 54.56,
           "unit": "",
           "note": "forecast_engine driver"
         },
         "driver_neighbor_context_eur_mwh": {
-          "value": 15.0,
+          "value": 6.48,
           "unit": "",
           "note": "forecast_engine driver"
         },
         "driver_avg_load_mw": {
-          "value": 10402.0,
+          "value": 11328.0,
           "unit": "",
           "note": "forecast_engine driver"
         },
         "driver_avg_wind_mw": {
-          "value": 4439.0,
+          "value": 4297.0,
           "unit": "",
           "note": "forecast_engine driver"
         },
         "driver_avg_net_load_mw": {
-          "value": 5906.0,
+          "value": 7028.0,
           "unit": "",
           "note": "forecast_engine driver"
         }
       },
       "change_from_previous": {
-        "old": 16.35,
-        "new": 5.82,
-        "delta": -10.53
+        "old": 7.68,
+        "new": 7.55,
+        "delta": -0.13
       }
     },
     {
-      "date": "2026-11-09",
-      "d_plus": 6,
+      "date": "2026-12-02",
+      "d_plus": 4,
       "value_type": "forecast",
-      "p10_snt_kwh_vat": 1.9,
-      "p50_snt_kwh_vat": 7.32,
-      "p90_snt_kwh_vat": 12.07,
-      "baseline_snt_kwh_vat": 2.6,
-      "cheapest_3h": "02:00-05:00",
-      "expensive_3h": "17:00-20:00",
-      "risk": "korkea",
-      "uncertainty": {
-        "weather_component_snt_kwh": 2.79,
-        "model_component_snt_kwh": 2.29,
-        "half_width_snt_kwh": 5.09
-      },
-      "diagnostics": {
-        "p10_price": {
-          "value": 1.9,
-          "unit": "snt/kWh",
-          "note": "paivaennuste"
-        },
-        "p50_price": {
-          "value": 7.32,
-          "unit": "snt/kWh",
-          "note": "paivaennuste"
-        },
-        "p90_price": {
-          "value": 12.07,
-          "unit": "snt/kWh",
-          "note": "paivaennuste"
-        },
-        "baseline_price": {
-          "value": 2.6,
-          "unit": "snt/kWh",
-          "note": "baseline"
-        },
-        "temperature": {
-          "value": 4.13,
-          "unit": "C",
-          "note": "paivakeskiarvo"
-        },
-        "wind_100m": {
-          "value": 6.06,
-          "unit": "m/s",
-          "note": "paivakeskiarvo"
-        },
-        "wind_uncertainty": {
-          "value": 5.18,
-          "unit": "m/s",
-          "note": "ensemble spread"
-        },
-        "driver_anchor_eur_mwh": {
-          "value": 20.67,
-          "unit": "",
-          "note": "forecast_engine driver"
-        },
-        "driver_neighbor_context_eur_mwh": {
-          "value": 15.0,
-          "unit": "",
-          "note": "forecast_engine driver"
-        },
-        "driver_avg_load_mw": {
-          "value": 10412.0,
-          "unit": "",
-          "note": "forecast_engine driver"
-        },
-        "driver_avg_wind_mw": {
-          "value": 2890.0,
-          "unit": "",
-          "note": "forecast_engine driver"
-        },
-        "driver_avg_net_load_mw": {
-          "value": 7489.0,
-          "unit": "",
-          "note": "forecast_engine driver"
-        }
-      },
-      "change_from_previous": {
-        "old": 17.04,
-        "new": 7.32,
-        "delta": -9.72
-      }
-    },
-    {
-      "date": "2026-11-10",
-      "d_plus": 7,
-      "value_type": "forecast",
-      "p10_snt_kwh_vat": -0.23,
-      "p50_snt_kwh_vat": 6.76,
-      "p90_snt_kwh_vat": 12.59,
-      "baseline_snt_kwh_vat": 2.6,
-      "cheapest_3h": "02:00-05:00",
-      "expensive_3h": "17:00-20:00",
-      "risk": "korkea",
-      "uncertainty": {
-        "weather_component_snt_kwh": 3.87,
-        "model_component_snt_kwh": 2.54,
-        "half_width_snt_kwh": 6.41
-      },
-      "diagnostics": {
-        "p10_price": {
-          "value": -0.23,
-          "unit": "snt/kWh",
-          "note": "paivaennuste"
-        },
-        "p50_price": {
-          "value": 6.76,
-          "unit": "snt/kWh",
-          "note": "paivaennuste"
-        },
-        "p90_price": {
-          "value": 12.59,
-          "unit": "snt/kWh",
-          "note": "paivaennuste"
-        },
-        "baseline_price": {
-          "value": 2.6,
-          "unit": "snt/kWh",
-          "note": "baseline"
-        },
-        "temperature": {
-          "value": 4.13,
-          "unit": "C",
-          "note": "paivakeskiarvo"
-        },
-        "wind_100m": {
-          "value": 7.01,
-          "unit": "m/s",
-          "note": "paivakeskiarvo"
-        },
-        "wind_uncertainty": {
-          "value": 6.16,
-          "unit": "m/s",
-          "note": "ensemble spread"
-        },
-        "driver_anchor_eur_mwh": {
-          "value": 20.67,
-          "unit": "",
-          "note": "forecast_engine driver"
-        },
-        "driver_neighbor_context_eur_mwh": {
-          "value": 15.0,
-          "unit": "",
-          "note": "forecast_engine driver"
-        },
-        "driver_avg_load_mw": {
-          "value": 10411.0,
-          "unit": "",
-          "note": "forecast_engine driver"
-        },
-        "driver_avg_wind_mw": {
-          "value": 3449.0,
-          "unit": "",
-          "note": "forecast_engine driver"
-        },
-        "driver_avg_net_load_mw": {
-          "value": 6935.0,
-          "unit": "",
-          "note": "forecast_engine driver"
-        }
-      },
-      "change_from_previous": {
-        "old": 16.31,
-        "new": 6.76,
-        "delta": -9.54
-      }
-    },
-    {
-      "date": "2026-11-11",
-      "d_plus": 8,
-      "value_type": "forecast",
-      "p10_snt_kwh_vat": -1.38,
-      "p50_snt_kwh_vat": 6.19,
-      "p90_snt_kwh_vat": 12.65,
-      "baseline_snt_kwh_vat": 2.6,
+      "p10_snt_kwh_vat": 1.07,
+      "p50_snt_kwh_vat": 5.94,
+      "p90_snt_kwh_vat": 10.54,
+      "baseline_snt_kwh_vat": 6.85,
       "cheapest_3h": "03:00-06:00",
       "expensive_3h": "17:00-20:00",
       "risk": "korkea",
       "uncertainty": {
-        "weather_component_snt_kwh": 4.39,
-        "model_component_snt_kwh": 2.62,
-        "half_width_snt_kwh": 7.01
+        "weather_component_snt_kwh": 2.2,
+        "model_component_snt_kwh": 2.53,
+        "half_width_snt_kwh": 4.73
       },
       "diagnostics": {
         "p10_price": {
-          "value": -1.38,
+          "value": 1.07,
           "unit": "snt/kWh",
           "note": "paivaennuste"
         },
         "p50_price": {
-          "value": 6.19,
+          "value": 5.94,
           "unit": "snt/kWh",
           "note": "paivaennuste"
         },
         "p90_price": {
-          "value": 12.65,
+          "value": 10.54,
           "unit": "snt/kWh",
           "note": "paivaennuste"
         },
         "baseline_price": {
-          "value": 2.6,
+          "value": 6.85,
           "unit": "snt/kWh",
           "note": "baseline"
         },
+        "production_forecast": {
+          "value": 352.07,
+          "unit": "MW",
+          "note": "paivakeskiarvo"
+        },
         "temperature": {
-          "value": 5.17,
+          "value": 4.13,
           "unit": "C",
           "note": "paivakeskiarvo"
         },
         "wind_100m": {
-          "value": 7.91,
+          "value": 8.9,
           "unit": "m/s",
           "note": "paivakeskiarvo"
         },
         "wind_uncertainty": {
-          "value": 5.85,
+          "value": 4.19,
           "unit": "m/s",
           "note": "ensemble spread"
         },
         "driver_anchor_eur_mwh": {
-          "value": 20.67,
+          "value": 54.56,
           "unit": "",
           "note": "forecast_engine driver"
         },
         "driver_neighbor_context_eur_mwh": {
-          "value": 15.0,
+          "value": 6.48,
           "unit": "",
           "note": "forecast_engine driver"
         },
         "driver_avg_load_mw": {
-          "value": 10385.0,
+          "value": 11456.0,
           "unit": "",
           "note": "forecast_engine driver"
         },
         "driver_avg_wind_mw": {
-          "value": 4291.0,
+          "value": 6562.0,
           "unit": "",
           "note": "forecast_engine driver"
         },
         "driver_avg_net_load_mw": {
-          "value": 6071.0,
+          "value": 4890.0,
           "unit": "",
           "note": "forecast_engine driver"
         }
       },
       "change_from_previous": {
-        "old": 15.4,
-        "new": 6.19,
-        "delta": -9.21
+        "old": 5.94,
+        "new": 5.94,
+        "delta": -0.01
       }
     },
     {
-      "date": "2026-11-12",
+      "date": "2026-12-03",
+      "d_plus": 5,
+      "value_type": "forecast",
+      "p10_snt_kwh_vat": 2.31,
+      "p50_snt_kwh_vat": 7.81,
+      "p90_snt_kwh_vat": 12.54,
+      "baseline_snt_kwh_vat": 6.85,
+      "cheapest_3h": "02:00-05:00",
+      "expensive_3h": "17:00-20:00",
+      "risk": "korkea",
+      "uncertainty": {
+        "weather_component_snt_kwh": 2.62,
+        "model_component_snt_kwh": 2.5,
+        "half_width_snt_kwh": 5.12
+      },
+      "diagnostics": {
+        "p10_price": {
+          "value": 2.31,
+          "unit": "snt/kWh",
+          "note": "paivaennuste"
+        },
+        "p50_price": {
+          "value": 7.81,
+          "unit": "snt/kWh",
+          "note": "paivaennuste"
+        },
+        "p90_price": {
+          "value": 12.54,
+          "unit": "snt/kWh",
+          "note": "paivaennuste"
+        },
+        "baseline_price": {
+          "value": 6.85,
+          "unit": "snt/kWh",
+          "note": "baseline"
+        },
+        "temperature": {
+          "value": 2.22,
+          "unit": "C",
+          "note": "paivakeskiarvo"
+        },
+        "wind_100m": {
+          "value": 6.95,
+          "unit": "m/s",
+          "note": "paivakeskiarvo"
+        },
+        "wind_uncertainty": {
+          "value": 4.88,
+          "unit": "m/s",
+          "note": "ensemble spread"
+        },
+        "driver_anchor_eur_mwh": {
+          "value": 54.56,
+          "unit": "",
+          "note": "forecast_engine driver"
+        },
+        "driver_neighbor_context_eur_mwh": {
+          "value": 6.48,
+          "unit": "",
+          "note": "forecast_engine driver"
+        },
+        "driver_avg_load_mw": {
+          "value": 11476.0,
+          "unit": "",
+          "note": "forecast_engine driver"
+        },
+        "driver_avg_wind_mw": {
+          "value": 4095.0,
+          "unit": "",
+          "note": "forecast_engine driver"
+        },
+        "driver_avg_net_load_mw": {
+          "value": 7379.0,
+          "unit": "",
+          "note": "forecast_engine driver"
+        }
+      },
+      "change_from_previous": {
+        "old": 8.13,
+        "new": 7.81,
+        "delta": -0.33
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "d_plus": 6,
+      "value_type": "forecast",
+      "p10_snt_kwh_vat": 0.16,
+      "p50_snt_kwh_vat": 7.33,
+      "p90_snt_kwh_vat": 13.05,
+      "baseline_snt_kwh_vat": 6.85,
+      "cheapest_3h": "03:00-06:00",
+      "expensive_3h": "17:00-20:00",
+      "risk": "korkea",
+      "uncertainty": {
+        "weather_component_snt_kwh": 3.66,
+        "model_component_snt_kwh": 2.78,
+        "half_width_snt_kwh": 6.45
+      },
+      "diagnostics": {
+        "p10_price": {
+          "value": 0.16,
+          "unit": "snt/kWh",
+          "note": "paivaennuste"
+        },
+        "p50_price": {
+          "value": 7.33,
+          "unit": "snt/kWh",
+          "note": "paivaennuste"
+        },
+        "p90_price": {
+          "value": 13.05,
+          "unit": "snt/kWh",
+          "note": "paivaennuste"
+        },
+        "baseline_price": {
+          "value": 6.85,
+          "unit": "snt/kWh",
+          "note": "baseline"
+        },
+        "temperature": {
+          "value": 0.92,
+          "unit": "C",
+          "note": "paivakeskiarvo"
+        },
+        "wind_100m": {
+          "value": 8.81,
+          "unit": "m/s",
+          "note": "paivakeskiarvo"
+        },
+        "wind_uncertainty": {
+          "value": 5.92,
+          "unit": "m/s",
+          "note": "ensemble spread"
+        },
+        "driver_anchor_eur_mwh": {
+          "value": 54.56,
+          "unit": "",
+          "note": "forecast_engine driver"
+        },
+        "driver_neighbor_context_eur_mwh": {
+          "value": 6.48,
+          "unit": "",
+          "note": "forecast_engine driver"
+        },
+        "driver_avg_load_mw": {
+          "value": 11495.0,
+          "unit": "",
+          "note": "forecast_engine driver"
+        },
+        "driver_avg_wind_mw": {
+          "value": 4740.0,
+          "unit": "",
+          "note": "forecast_engine driver"
+        },
+        "driver_avg_net_load_mw": {
+          "value": 6747.0,
+          "unit": "",
+          "note": "forecast_engine driver"
+        }
+      },
+      "change_from_previous": {
+        "old": 7.42,
+        "new": 7.33,
+        "delta": -0.09
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "d_plus": 7,
+      "value_type": "forecast",
+      "p10_snt_kwh_vat": 0.3,
+      "p50_snt_kwh_vat": 7.45,
+      "p90_snt_kwh_vat": 13.35,
+      "baseline_snt_kwh_vat": 6.85,
+      "cheapest_3h": "02:00-05:00",
+      "expensive_3h": "17:00-20:00",
+      "risk": "korkea",
+      "uncertainty": {
+        "weather_component_snt_kwh": 3.94,
+        "model_component_snt_kwh": 2.59,
+        "half_width_snt_kwh": 6.53
+      },
+      "diagnostics": {
+        "p10_price": {
+          "value": 0.3,
+          "unit": "snt/kWh",
+          "note": "paivaennuste"
+        },
+        "p50_price": {
+          "value": 7.45,
+          "unit": "snt/kWh",
+          "note": "paivaennuste"
+        },
+        "p90_price": {
+          "value": 13.35,
+          "unit": "snt/kWh",
+          "note": "paivaennuste"
+        },
+        "baseline_price": {
+          "value": 6.85,
+          "unit": "snt/kWh",
+          "note": "baseline"
+        },
+        "temperature": {
+          "value": -0.74,
+          "unit": "C",
+          "note": "paivakeskiarvo"
+        },
+        "wind_100m": {
+          "value": 5.98,
+          "unit": "m/s",
+          "note": "paivakeskiarvo"
+        },
+        "wind_uncertainty": {
+          "value": 6.15,
+          "unit": "m/s",
+          "note": "ensemble spread"
+        },
+        "driver_anchor_eur_mwh": {
+          "value": 54.56,
+          "unit": "",
+          "note": "forecast_engine driver"
+        },
+        "driver_neighbor_context_eur_mwh": {
+          "value": 6.48,
+          "unit": "",
+          "note": "forecast_engine driver"
+        },
+        "driver_avg_load_mw": {
+          "value": 11408.0,
+          "unit": "",
+          "note": "forecast_engine driver"
+        },
+        "driver_avg_wind_mw": {
+          "value": 4134.0,
+          "unit": "",
+          "note": "forecast_engine driver"
+        },
+        "driver_avg_net_load_mw": {
+          "value": 7264.0,
+          "unit": "",
+          "note": "forecast_engine driver"
+        }
+      },
+      "change_from_previous": {
+        "old": 7.6,
+        "new": 7.45,
+        "delta": -0.15
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "d_plus": 8,
+      "value_type": "forecast",
+      "p10_snt_kwh_vat": -1.21,
+      "p50_snt_kwh_vat": 7.13,
+      "p90_snt_kwh_vat": 14.11,
+      "baseline_snt_kwh_vat": 6.85,
+      "cheapest_3h": "03:00-06:00",
+      "expensive_3h": "17:00-20:00",
+      "risk": "korkea",
+      "uncertainty": {
+        "weather_component_snt_kwh": 5.03,
+        "model_component_snt_kwh": 2.63,
+        "half_width_snt_kwh": 7.66
+      },
+      "diagnostics": {
+        "p10_price": {
+          "value": -1.21,
+          "unit": "snt/kWh",
+          "note": "paivaennuste"
+        },
+        "p50_price": {
+          "value": 7.13,
+          "unit": "snt/kWh",
+          "note": "paivaennuste"
+        },
+        "p90_price": {
+          "value": 14.11,
+          "unit": "snt/kWh",
+          "note": "paivaennuste"
+        },
+        "baseline_price": {
+          "value": 6.85,
+          "unit": "snt/kWh",
+          "note": "baseline"
+        },
+        "temperature": {
+          "value": 0.72,
+          "unit": "C",
+          "note": "paivakeskiarvo"
+        },
+        "wind_100m": {
+          "value": 6.59,
+          "unit": "m/s",
+          "note": "paivakeskiarvo"
+        },
+        "wind_uncertainty": {
+          "value": 7.07,
+          "unit": "m/s",
+          "note": "ensemble spread"
+        },
+        "driver_anchor_eur_mwh": {
+          "value": 54.56,
+          "unit": "",
+          "note": "forecast_engine driver"
+        },
+        "driver_neighbor_context_eur_mwh": {
+          "value": 6.48,
+          "unit": "",
+          "note": "forecast_engine driver"
+        },
+        "driver_avg_load_mw": {
+          "value": 11394.0,
+          "unit": "",
+          "note": "forecast_engine driver"
+        },
+        "driver_avg_wind_mw": {
+          "value": 4625.0,
+          "unit": "",
+          "note": "forecast_engine driver"
+        },
+        "driver_avg_net_load_mw": {
+          "value": 6766.0,
+          "unit": "",
+          "note": "forecast_engine driver"
+        }
+      },
+      "change_from_previous": {
+        "old": 7.25,
+        "new": 7.13,
+        "delta": -0.12
+      }
+    },
+    {
+      "date": "2026-12-07",
       "d_plus": 9,
       "value_type": "forecast",
-      "p10_snt_kwh_vat": -3.23,
-      "p50_snt_kwh_vat": 6.47,
-      "p90_snt_kwh_vat": 13.88,
-      "baseline_snt_kwh_vat": 2.6,
+      "p10_snt_kwh_vat": -0.37,
+      "p50_snt_kwh_vat": 7.86,
+      "p90_snt_kwh_vat": 14.38,
+      "baseline_snt_kwh_vat": 6.85,
       "cheapest_3h": "02:00-05:00",
       "expensive_3h": "17:00-20:00",
       "risk": "korkea",
       "uncertainty": {
-        "weather_component_snt_kwh": 6.07,
-        "model_component_snt_kwh": 2.49,
-        "half_width_snt_kwh": 8.55
+        "weather_component_snt_kwh": 4.89,
+        "model_component_snt_kwh": 2.48,
+        "half_width_snt_kwh": 7.37
       },
       "diagnostics": {
         "p10_price": {
-          "value": -3.23,
+          "value": -0.37,
           "unit": "snt/kWh",
           "note": "paivaennuste"
         },
         "p50_price": {
-          "value": 6.47,
+          "value": 7.86,
           "unit": "snt/kWh",
           "note": "paivaennuste"
         },
         "p90_price": {
-          "value": 13.88,
+          "value": 14.38,
           "unit": "snt/kWh",
           "note": "paivaennuste"
         },
         "baseline_price": {
-          "value": 2.6,
+          "value": 6.85,
           "unit": "snt/kWh",
           "note": "baseline"
         },
         "temperature": {
-          "value": 4.75,
+          "value": -0.1,
           "unit": "C",
           "note": "paivakeskiarvo"
         },
         "wind_100m": {
-          "value": 6.17,
+          "value": 5.21,
           "unit": "m/s",
           "note": "paivakeskiarvo"
         },
         "wind_uncertainty": {
-          "value": 7.97,
+          "value": 6.12,
           "unit": "m/s",
           "note": "ensemble spread"
         },
         "driver_anchor_eur_mwh": {
-          "value": 20.67,
+          "value": 54.56,
           "unit": "",
           "note": "forecast_engine driver"
         },
         "driver_neighbor_context_eur_mwh": {
-          "value": 15.0,
+          "value": 6.48,
           "unit": "",
           "note": "forecast_engine driver"
         },
         "driver_avg_load_mw": {
-          "value": 10390.0,
+          "value": 11507.0,
           "unit": "",
           "note": "forecast_engine driver"
         },
         "driver_avg_wind_mw": {
-          "value": 3838.0,
+          "value": 3921.0,
           "unit": "",
           "note": "forecast_engine driver"
         },
         "driver_avg_net_load_mw": {
-          "value": 6540.0,
+          "value": 7580.0,
           "unit": "",
           "note": "forecast_engine driver"
         }
       },
       "change_from_previous": {
-        "old": 15.1,
-        "new": 6.47,
-        "delta": -8.63
+        "old": 8.03,
+        "new": 7.86,
+        "delta": -0.16
       }
     },
     {
-      "date": "2026-11-13",
+      "date": "2026-12-08",
       "d_plus": 10,
       "value_type": "forecast",
-      "p10_snt_kwh_vat": -2.92,
-      "p50_snt_kwh_vat": 6.71,
-      "p90_snt_kwh_vat": 14.19,
-      "baseline_snt_kwh_vat": 2.6,
+      "p10_snt_kwh_vat": -0.38,
+      "p50_snt_kwh_vat": 8.29,
+      "p90_snt_kwh_vat": 15.15,
+      "baseline_snt_kwh_vat": 6.85,
       "cheapest_3h": "02:00-05:00",
       "expensive_3h": "17:00-20:00",
       "risk": "korkea",
       "uncertainty": {
-        "weather_component_snt_kwh": 6.25,
-        "model_component_snt_kwh": 2.3,
-        "half_width_snt_kwh": 8.55
+        "weather_component_snt_kwh": 5.62,
+        "model_component_snt_kwh": 2.15,
+        "half_width_snt_kwh": 7.76
       },
       "diagnostics": {
         "p10_price": {
-          "value": -2.92,
+          "value": -0.38,
           "unit": "snt/kWh",
           "note": "paivaennuste"
         },
         "p50_price": {
-          "value": 6.71,
+          "value": 8.29,
           "unit": "snt/kWh",
           "note": "paivaennuste"
         },
         "p90_price": {
-          "value": 14.19,
+          "value": 15.15,
           "unit": "snt/kWh",
           "note": "paivaennuste"
         },
         "baseline_price": {
-          "value": 2.6,
+          "value": 6.85,
           "unit": "snt/kWh",
           "note": "baseline"
         },
         "temperature": {
-          "value": 0.31,
+          "value": -0.19,
           "unit": "C",
           "note": "paivakeskiarvo"
         },
         "wind_100m": {
-          "value": 6.17,
+          "value": 4.1,
           "unit": "m/s",
           "note": "paivakeskiarvo"
         },
         "wind_uncertainty": {
-          "value": 7.64,
+          "value": 7.34,
           "unit": "m/s",
           "note": "ensemble spread"
         },
         "driver_anchor_eur_mwh": {
-          "value": 20.67,
+          "value": 54.56,
           "unit": "",
           "note": "forecast_engine driver"
         },
         "driver_neighbor_context_eur_mwh": {
-          "value": 15.0,
+          "value": 6.48,
           "unit": "",
           "note": "forecast_engine driver"
         },
         "driver_avg_load_mw": {
-          "value": 10501.0,
+          "value": 11509.0,
           "unit": "",
           "note": "forecast_engine driver"
         },
         "driver_avg_wind_mw": {
-          "value": 3503.0,
+          "value": 3296.0,
           "unit": "",
           "note": "forecast_engine driver"
         },
         "driver_avg_net_load_mw": {
-          "value": 6950.0,
+          "value": 8208.0,
           "unit": "",
           "note": "forecast_engine driver"
         }
       },
       "change_from_previous": {
-        "old": 14.71,
-        "new": 6.71,
-        "delta": -8.0
+        "old": 8.47,
+        "new": 8.29,
+        "delta": -0.18
       }
     },
     {
-      "date": "2026-11-14",
+      "date": "2026-12-09",
       "d_plus": 11,
       "value_type": "forecast",
-      "p10_snt_kwh_vat": -3.03,
-      "p50_snt_kwh_vat": 6.64,
-      "p90_snt_kwh_vat": 14.17,
-      "baseline_snt_kwh_vat": 2.6,
+      "p10_snt_kwh_vat": -1.96,
+      "p50_snt_kwh_vat": 8.14,
+      "p90_snt_kwh_vat": 15.73,
+      "baseline_snt_kwh_vat": 6.85,
       "cheapest_3h": "02:00-05:00",
       "expensive_3h": "17:00-20:00",
       "risk": "korkea",
       "uncertainty": {
-        "weather_component_snt_kwh": 6.45,
-        "model_component_snt_kwh": 2.15,
-        "half_width_snt_kwh": 8.6
+        "weather_component_snt_kwh": 6.81,
+        "model_component_snt_kwh": 2.03,
+        "half_width_snt_kwh": 8.84
       },
       "diagnostics": {
         "p10_price": {
-          "value": -3.03,
+          "value": -1.96,
           "unit": "snt/kWh",
           "note": "paivaennuste"
         },
         "p50_price": {
-          "value": 6.64,
+          "value": 8.14,
           "unit": "snt/kWh",
           "note": "paivaennuste"
         },
         "p90_price": {
-          "value": 14.17,
+          "value": 15.73,
           "unit": "snt/kWh",
           "note": "paivaennuste"
         },
         "baseline_price": {
-          "value": 2.6,
+          "value": 6.85,
           "unit": "snt/kWh",
           "note": "baseline"
         },
         "temperature": {
-          "value": 1.66,
+          "value": -0.48,
           "unit": "C",
           "note": "paivakeskiarvo"
         },
         "wind_100m": {
-          "value": 7.2,
+          "value": 3.13,
           "unit": "m/s",
           "note": "paivakeskiarvo"
         },
         "wind_uncertainty": {
-          "value": 7.2,
+          "value": 8.04,
           "unit": "m/s",
           "note": "ensemble spread"
         },
         "driver_anchor_eur_mwh": {
-          "value": 20.67,
+          "value": 54.56,
           "unit": "",
           "note": "forecast_engine driver"
         },
         "driver_neighbor_context_eur_mwh": {
-          "value": 15.0,
+          "value": 6.48,
           "unit": "",
           "note": "forecast_engine driver"
         },
         "driver_avg_load_mw": {
-          "value": 10482.0,
+          "value": 11511.0,
           "unit": "",
           "note": "forecast_engine driver"
         },
         "driver_avg_wind_mw": {
-          "value": 3249.0,
+          "value": 3421.0,
           "unit": "",
           "note": "forecast_engine driver"
         },
         "driver_avg_net_load_mw": {
-          "value": 7187.0,
+          "value": 8087.0,
           "unit": "",
           "note": "forecast_engine driver"
         }
       },
       "change_from_previous": {
-        "old": 14.18,
-        "new": 6.64,
-        "delta": -7.53
+        "old": 8.31,
+        "new": 8.14,
+        "delta": -0.17
       }
     },
     {
-      "date": "2026-11-15",
+      "date": "2026-12-10",
       "d_plus": 12,
       "value_type": "forecast",
-      "p10_snt_kwh_vat": -2.67,
-      "p50_snt_kwh_vat": 6.59,
-      "p90_snt_kwh_vat": 14.32,
-      "baseline_snt_kwh_vat": 2.6,
-      "cheapest_3h": "02:00-05:00",
+      "p10_snt_kwh_vat": -3.16,
+      "p50_snt_kwh_vat": 7.95,
+      "p90_snt_kwh_vat": 16.33,
+      "baseline_snt_kwh_vat": 6.85,
+      "cheapest_3h": "03:00-06:00",
       "expensive_3h": "17:00-20:00",
       "risk": "korkea",
       "uncertainty": {
-        "weather_component_snt_kwh": 6.5,
-        "model_component_snt_kwh": 1.99,
-        "half_width_snt_kwh": 8.49
+        "weather_component_snt_kwh": 7.79,
+        "model_component_snt_kwh": 1.95,
+        "half_width_snt_kwh": 9.74
       },
       "diagnostics": {
         "p10_price": {
-          "value": -2.67,
+          "value": -3.16,
           "unit": "snt/kWh",
           "note": "paivaennuste"
         },
         "p50_price": {
-          "value": 6.59,
+          "value": 7.95,
           "unit": "snt/kWh",
           "note": "paivaennuste"
         },
         "p90_price": {
-          "value": 14.32,
+          "value": 16.33,
           "unit": "snt/kWh",
           "note": "paivaennuste"
         },
         "baseline_price": {
-          "value": 2.6,
+          "value": 6.85,
           "unit": "snt/kWh",
           "note": "baseline"
         },
         "temperature": {
-          "value": 5.05,
+          "value": -1.78,
           "unit": "C",
           "note": "paivakeskiarvo"
         },
         "wind_100m": {
-          "value": 8.4,
+          "value": 3.41,
           "unit": "m/s",
           "note": "paivakeskiarvo"
         },
         "wind_uncertainty": {
-          "value": 6.63,
+          "value": 8.84,
           "unit": "m/s",
           "note": "ensemble spread"
         },
         "driver_anchor_eur_mwh": {
-          "value": 20.67,
+          "value": 54.56,
           "unit": "",
           "note": "forecast_engine driver"
         },
         "driver_neighbor_context_eur_mwh": {
-          "value": 15.0,
+          "value": 6.48,
           "unit": "",
           "note": "forecast_engine driver"
         },
         "driver_avg_load_mw": {
-          "value": 10389.0,
+          "value": 11526.0,
           "unit": "",
           "note": "forecast_engine driver"
         },
         "driver_avg_wind_mw": {
-          "value": 3258.0,
+          "value": 3700.0,
           "unit": "",
           "note": "forecast_engine driver"
         },
         "driver_avg_net_load_mw": {
-          "value": 7109.0,
+          "value": 7821.0,
           "unit": "",
           "note": "forecast_engine driver"
         }
