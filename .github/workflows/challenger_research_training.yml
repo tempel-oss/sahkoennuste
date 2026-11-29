@@ -49,6 +49,7 @@ jobs:
         env:
           MATCHED_CACHE: ${{ steps.history.outputs.cache-matched-key }}
           PYTHONUNBUFFERED: "1"
+          COMPARE_PURGE: "1"
         run: |
           python research/train_cloud_research.py > "$RUNNER_TEMP/challenger-summary.log"
           cat "$RUNNER_TEMP/challenger-summary.log"
