@@ -2,6 +2,7 @@
 from __future__ import annotations
 import argparse
 from datetime import datetime, timezone
+from zoneinfo import ZoneInfo
 import html
 import json
 from pathlib import Path
@@ -14,12 +15,12 @@ PAGE = DEST / "challenger_models.html"
 def metrics(version, report):
     if version == "v0.1":
         overall = report["overall"]
-        n = report["evaluated_unique_hours"]
+        n = overall["n"]
         status = report["status"]
     else:
         chosen = report["selected_candidate"]
         overall = report["holdout"][chosen]
-        n = report["holdout_rows"]
+        n = overall["n"]
         status = report["status"]
     if status not in ("research_only", "shadow_only"):
         raise ValueError(f"{version}: research status invalid: {status}")
@@ -27,11 +28,12 @@ def metrics(version, report):
         "mae_eur_mwh": float(overall["challenger"]["mae_eur_mwh"]),
         "champion_mae_eur_mwh": float(overall["champion"]["mae_eur_mwh"]),
         "sample_count": int(n),
+        "skill_pct": float(overall["mae_skill_pct"]),
         "evaluation": "walk_forward" if version == "v0.1" else "historical_holdout",
     }
 
 def build(report1, report2, run_id, timestamp):
-    previous = json.loads(HISTORY.read_text(encoding="utf-8")) if HISTORY.exists() else {"schema_version": 1, "models": {}}
+    previous = json.loads(HISTORY.read_text(encoding="utf-8")) if HISTORY.exists() and HISTORY.stat().st_size else {"schema_version": 1, "models": {}}
     models = previous.setdefault("models", {})
     for version, report in (("v0.1", report1), ("v0.2", report2)):
         records = models.setdefault(version, [])
@@ -63,11 +65,12 @@ def render(data):
         delta_text = "Ensimmäinen mittaus" if delta is None else f'{delta / 10:+.2f} c/kWh ({("parani" if delta < 0 else "heikkeni" if delta > 0 else "ennallaan")})'
         cards.append(f'''<section class="card">
 <h2>Challenger {version}</h2>
-<div class="label">Viimeisin koulutusajo (UTC)</div><p>{html.escape(latest["completed_at_utc"])}</p>
-<div class="label">Challenger MAE</div><div class="metric">{latest["mae_eur_mwh"] / 10:.2f} <small>c/kWh</small></div>
+<div class="label">Viimeisin koulutusajo (Suomen aika)</div><p>{datetime.fromisoformat(latest["completed_at_utc"]).astimezone(ZoneInfo("Europe/Helsinki")).strftime("%d.%m.%Y %H:%M")}</p>
+<div class="label">Challenger MAE</div><div class="metric">{latest["mae_eur_mwh"] / 10:.2f} <small>c/kWh (alv 0 %)</small></div>
 <div class="label">Muutos edelliseen onnistuneeseen ajoon</div><p class="delta">{html.escape(delta_text)}</p>
 <div class="label">Champion MAE samassa vertailussa</div><p>{latest["champion_mae_eur_mwh"] / 10:.2f} c/kWh</p>
-<div class="label">Vertailumenetelmä</div><p>{'Ajallinen walk-forward' if version == 'v0.1' else 'Historiallinen holdout'} · {latest["sample_count"]} {'kohdetuntia' if version == 'v0.1' else 'havaintoriviä'}</p>
+<div class="label">Paremmuus championiin nähden</div><p>{latest.get("skill_pct", 100*(1-latest["mae_eur_mwh"]/latest["champion_mae_eur_mwh"])):+.2f} %</p>
+<div class="label">Vertailumenetelmä</div><p>{'Ajallinen walk-forward' if version == 'v0.1' else 'Historiallinen holdout'} · {latest["sample_count"]} havaintoriviä</p>
 <p><a href="https://github.com/tempel-oss/sahkoennuste/actions/runs/{html.escape(latest["run_id"])}">Ajon loki GitHubissa</a></p>
 </section>''')
     PAGE.write_text('''<!doctype html><html lang="fi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
