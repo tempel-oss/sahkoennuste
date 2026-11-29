@@ -37,7 +37,8 @@ def hourly_actuals(prices):
     return pd.DataFrame(rows).sort_values('actual_available_at').drop_duplicates('target_time')
 
 
-def research(db_path, work):
+def research(db_path, work, strict_availability=True, as_of=None):
+    as_of = pd.Timestamp.now(tz='UTC') if as_of is None else as_of
     with contextlib.closing(sqlite3.connect(Path(db_path).resolve().as_uri() + '?mode=ro', uri=True)) as con:
         columns = {r[1] for r in con.execute('PRAGMA table_info(price_forecast_runs)')}
         slots = ', r.issue_slot, r.issue_slot_source' if 'issue_slot_source' in columns else ''
@@ -54,7 +55,7 @@ def research(db_path, work):
         forecasts[c] = pd.to_datetime(forecasts[c], utc=True, errors='coerce')
     assert not forecasts.duplicated(['forecast_run_id', 'target_time']).any()
     hours = hourly_actuals(prices)
-    hours = hours[hours.actual_available_at <= pd.Timestamp.now(tz='UTC')]
+    hours = hours[hours.actual_available_at <= as_of]
     merged = forecasts.merge(hours, on='target_time', validate='many_to_one')
     merged = merged[merged.target_time > merged.issue_time].copy()
     # Only numeric model features plus required identifiers remain in the temporary matrix.
@@ -69,7 +70,9 @@ def research(db_path, work):
     for i, block in enumerate(blocks, 1):
         test = df[df.forecast_run_id.isin(block.forecast_run_id)].copy()
         start = test.issue_time.min()
-        train = df[(df.issue_time < start) & (df.target_time < start) & (df.actual_available_at < start)]
+        train = df[(df.issue_time < start) & (df.target_time < start)]
+        if strict_availability:
+            train = train[train.actual_available_at < start]
         report = dict(fold=i, train_rows=len(train), train_runs=int(train.forecast_run_id.nunique()),
                       test_rows=len(test), test_runs=int(test.forecast_run_id.nunique()),
                       unique_test_hours=int(test.target_time.nunique()),
@@ -90,7 +93,7 @@ def research(db_path, work):
                   training_runs=int(df.forecast_run_id.nunique()), unique_target_hours=int(df.target_time.nunique()),
                   first_issue=df.issue_time.min().isoformat(), last_issue=df.issue_time.max().isoformat(),
                   hourly_target_policy='duration-weighted complete hour; first complete snapshot',
-                  purge='earlier issue and target; complete actual available before test issue', folds=reports)
+                  purge=('earlier issue and target; complete actual available before test issue' if strict_availability else 'earlier issue and target only; diagnostic comparison'), folds=reports)
     if parts:
         oof = pd.concat(parts, ignore_index=True)
         assert not oof.duplicated(['forecast_run_id', 'target_time']).any()
@@ -115,7 +118,11 @@ if __name__ == '__main__':
             with contextlib.closing(sqlite3.connect(copy)) as dst:
                 src.backup(dst)
         with contextlib.redirect_stdout(io.StringIO()):
-            result = research(copy, work)
+            as_of = pd.Timestamp.now(tz='UTC')
+            result = research(copy, work, as_of=as_of)
+            if os.environ.get('COMPARE_PURGE') == '1':
+                diagnostic = research(copy, work, strict_availability=False, as_of=as_of)
+                result['purge_comparison'] = {k: diagnostic[k] for k in ('status', 'folds', 'overall', 'by_horizon', 'by_slot', 'purge') if k in diagnostic}
         print('BEGIN_RESEARCH_SUMMARY')
         print(json.dumps(result, indent=2, allow_nan=False))
         print('END_RESEARCH_SUMMARY')
