@@ -51,7 +51,10 @@ jobs:
       - name: Evaluate challenger v0.1
         env:
           MATCHED_CACHE: ${{ steps.restore.outputs.cache-matched-key }}
-        run: python research/train_cloud_research.py > "$RUNNER_TEMP/v01.log"
+          COMPARE_PURGE: "1"
+        run: |
+          python research/train_cloud_research.py > "$RUNNER_TEMP/v01.log"
+          cat "$RUNNER_TEMP/v01.log"
       - name: Evaluate challenger v0.2
         env:
           MATCHED_CACHE: ${{ steps.restore.outputs.cache-matched-key }}
@@ -61,7 +64,10 @@ jobs:
           RUN_ID: ${{ github.run_id }}
         run: |
           git fetch origin main
-          git show origin/main:output/challenger_training_history.json > output/challenger_training_history.json 2>/dev/null || true
+          mkdir -p output
+          if git cat-file -e origin/main:output/challenger_training_history.json 2>/dev/null; then
+            git show origin/main:output/challenger_training_history.json > output/challenger_training_history.json
+          fi
           python scripts/publish_challenger_training.py --v01 "$RUNNER_TEMP/v01.log" --v02 "$RUNNER_TEMP/v02/report.json" --run-id "$RUN_ID"
           echo "## Challenger v0.1 / v0.2 daily research" >> "$GITHUB_STEP_SUMMARY"
           echo "Both models evaluated; MAE history updated. No model promotion." >> "$GITHUB_STEP_SUMMARY"
@@ -72,7 +78,8 @@ jobs:
           path: |
             output/challenger_training_history.json
             output/challenger_models.html
-            research_results/challenger_v2/
+            ${{ runner.temp }}/v02/
+            ${{ runner.temp }}/v01.log
           retention-days: 90
       - name: Publish unified comparison to main
         env:
