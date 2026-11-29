@@ -100,6 +100,36 @@ def research(db_path, work, strict_availability=True, as_of=None):
         overall, horizon, slot = model._group_reports(oof)
         result.update(overall=overall, by_horizon=horizon, by_slot=slot,
                       evaluated_unique_hours=int(oof.target_time.nunique()))
+        if os.environ.get('COMPARE_PURGE') == '1' and strict_availability:
+            audit = oof.copy()
+            audit['issue_day'] = audit.issue_time.dt.tz_convert('Europe/Helsinki').dt.strftime('%Y-%m-%d')
+            audit['champion_error'] = audit.p50_eur_mwh - audit.actual_eur_mwh
+            audit['challenger_error'] = audit.challenger_p50_eur_mwh - audit.actual_eur_mwh
+            audit['correction'] = audit.challenger_p50_eur_mwh - audit.p50_eur_mwh
+            def group_audit(frame, key):
+                rows = []
+                for value, g in frame.groupby(key):
+                    rows.append(dict(group=str(value), n=len(g),
+                        actual_mean=float(g.actual_eur_mwh.mean()),
+                        champion_mean=float(g.p50_eur_mwh.mean()),
+                        correction_mean=float(g.correction.mean()),
+                        metrics=model._comparison(g.actual_eur_mwh, g.p50_eur_mwh, g.challenger_p50_eur_mwh)))
+                return rows
+            if len(blocks) >= 4:
+                fourth = audit[audit.forecast_run_id.isin(blocks[3].forecast_run_id)]
+                result['fold4_audit'] = {key: group_audit(fourth, key) for key in ('issue_day', 'horizon_days', 'issue_slot')}
+            result['dataset_audit'] = dict(
+                duplicate_pairs=int(df.duplicated(['forecast_run_id','target_time']).sum()),
+                runs=[dict(run_id=str(k), issue_time=g.issue_time.min().isoformat(), rows=len(g))
+                      for k,g in df.groupby('forecast_run_id')],
+                feature_missing={c:int(df[c].isna().sum()) for c in model.BASE_FEATURES},
+                actual_mean=float(df.actual_eur_mwh.mean()))
+            export = os.environ.get('AUDIT_EXPORT_DIR')
+            if export:
+                dest = Path(export)
+                dest.mkdir(parents=True, exist_ok=True)
+                df.to_csv(dest / 'cloud_training_matrix.csv', index=False)
+                audit.to_csv(dest / 'cloud_oof_predictions.csv', index=False)
         model._fit_final(df, work)
         result['final_fit'] = 'completed; temporary model only, not published'
     else:
