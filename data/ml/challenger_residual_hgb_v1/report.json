@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-12-09T05:22:53+00:00",
+  "generated_at_utc": "2026-12-13T16:29:35+00:00",
   "status": "shadow_only",
   "champion": {
     "model_name": "fundamental_baseline",
@@ -41,10 +41,10 @@
   },
   "data": {
     "matrix_path": "C:\\Users\\Teemu\\ChatGPT\\v1.4.1\\electricity_forecaster\\data\\ml\\training_matrix.csv",
-    "rows": 53806,
-    "forecast_runs": 234,
+    "rows": 56657,
+    "forecast_runs": 243,
     "issue_start": "2026-09-01T21:59:16+00:00",
-    "issue_end": "2026-12-09T04:23:22+00:00"
+    "issue_end": "2026-12-13T14:22:32+00:00"
   },
   "leakage_controls": {
     "walk_forward": "chronological expanding-window",
@@ -55,403 +55,403 @@
   "walk_forward": {
     "folds": [
       {
-        "n": 6355,
+        "n": 6615,
         "champion": {
-          "n": 6355,
-          "mae_eur_mwh": 40.21,
-          "rmse_eur_mwh": 72.31,
-          "median_ae_eur_mwh": 20.191,
-          "bias_eur_mwh": -16.928
+          "n": 6615,
+          "mae_eur_mwh": 45.803,
+          "rmse_eur_mwh": 81.316,
+          "median_ae_eur_mwh": 21.083,
+          "bias_eur_mwh": -23.477
         },
         "challenger": {
-          "n": 6355,
-          "mae_eur_mwh": 41.152,
-          "rmse_eur_mwh": 67.26,
-          "median_ae_eur_mwh": 24.567,
-          "bias_eur_mwh": -2.56
+          "n": 6615,
+          "mae_eur_mwh": 42.915,
+          "rmse_eur_mwh": 77.312,
+          "median_ae_eur_mwh": 18.195,
+          "bias_eur_mwh": -18.39
         },
-        "mae_skill_pct": -2.34,
+        "mae_skill_pct": 6.31,
         "fold": 1,
-        "train_rows": 23188,
-        "train_runs": 115,
-        "test_rows": 6355,
-        "test_runs": 24,
-        "test_issue_start": "2026-10-15T17:50:30+00:00",
-        "test_issue_end": "2026-10-26T14:18:57+00:00"
+        "train_rows": 24222,
+        "train_runs": 119,
+        "test_rows": 6615,
+        "test_runs": 25,
+        "test_issue_start": "2026-10-17T16:24:54+00:00",
+        "test_issue_end": "2026-10-29T04:18:34+00:00"
+      },
+      {
+        "n": 6600,
+        "champion": {
+          "n": 6600,
+          "mae_eur_mwh": 71.788,
+          "rmse_eur_mwh": 98.885,
+          "median_ae_eur_mwh": 50.03,
+          "bias_eur_mwh": -3.724
+        },
+        "challenger": {
+          "n": 6600,
+          "mae_eur_mwh": 58.43,
+          "rmse_eur_mwh": 99.073,
+          "median_ae_eur_mwh": 18.037,
+          "bias_eur_mwh": -43.071
+        },
+        "mae_skill_pct": 18.61,
+        "fold": 2,
+        "train_rows": 30459,
+        "train_runs": 144,
+        "test_rows": 6600,
+        "test_runs": 25,
+        "test_issue_start": "2026-10-29T14:20:16+00:00",
+        "test_issue_end": "2026-11-10T14:23:13+00:00"
       },
       {
         "n": 6336,
         "champion": {
           "n": 6336,
-          "mae_eur_mwh": 66.027,
-          "rmse_eur_mwh": 96.462,
-          "median_ae_eur_mwh": 35.021,
-          "bias_eur_mwh": -10.664
+          "mae_eur_mwh": 65.69,
+          "rmse_eur_mwh": 89.196,
+          "median_ae_eur_mwh": 44.869,
+          "bias_eur_mwh": -30.862
         },
         "challenger": {
           "n": 6336,
-          "mae_eur_mwh": 54.146,
-          "rmse_eur_mwh": 99.309,
-          "median_ae_eur_mwh": 11.876,
-          "bias_eur_mwh": -46.019
+          "mae_eur_mwh": 76.845,
+          "rmse_eur_mwh": 90.239,
+          "median_ae_eur_mwh": 73.193,
+          "bias_eur_mwh": 38.093
         },
-        "mae_skill_pct": 17.99,
-        "fold": 2,
-        "train_rows": 29125,
-        "train_runs": 140,
+        "mae_skill_pct": -16.98,
+        "fold": 3,
+        "train_rows": 37254,
+        "train_runs": 170,
         "test_rows": 6336,
         "test_runs": 24,
-        "test_issue_start": "2026-10-27T04:19:30+00:00",
-        "test_issue_end": "2026-11-07T14:19:50+00:00"
+        "test_issue_start": "2026-11-11T04:21:40+00:00",
+        "test_issue_end": "2026-11-22T14:23:18+00:00"
       },
       {
-        "n": 6072,
+        "n": 6336,
         "champion": {
-          "n": 6072,
-          "mae_eur_mwh": 69.459,
-          "rmse_eur_mwh": 92.164,
-          "median_ae_eur_mwh": 49.875,
-          "bias_eur_mwh": -17.599
+          "n": 6336,
+          "mae_eur_mwh": 66.019,
+          "rmse_eur_mwh": 82.454,
+          "median_ae_eur_mwh": 55.99,
+          "bias_eur_mwh": 31.026
         },
         "challenger": {
-          "n": 6072,
-          "mae_eur_mwh": 63.187,
-          "rmse_eur_mwh": 89.218,
-          "median_ae_eur_mwh": 40.848,
-          "bias_eur_mwh": -36.927
+          "n": 6336,
+          "mae_eur_mwh": 56.03,
+          "rmse_eur_mwh": 72.936,
+          "median_ae_eur_mwh": 49.261,
+          "bias_eur_mwh": 6.757
         },
-        "mae_skill_pct": 9.03,
-        "fold": 3,
-        "train_rows": 35670,
-        "train_runs": 164,
-        "test_rows": 6072,
-        "test_runs": 23,
-        "test_issue_start": "2026-11-08T04:21:12+00:00",
-        "test_issue_end": "2026-11-19T04:20:56+00:00"
-      },
-      {
-        "n": 6003,
-        "champion": {
-          "n": 6003,
-          "mae_eur_mwh": 70.484,
-          "rmse_eur_mwh": 90.955,
-          "median_ae_eur_mwh": 56.622,
-          "bias_eur_mwh": 7.628
-        },
-        "challenger": {
-          "n": 6003,
-          "mae_eur_mwh": 86.128,
-          "rmse_eur_mwh": 102.02,
-          "median_ae_eur_mwh": 76.451,
-          "bias_eur_mwh": 63.334
-        },
-        "mae_skill_pct": -22.2,
+        "mae_skill_pct": 15.13,
         "fold": 4,
-        "train_rows": 41698,
-        "train_runs": 186,
-        "test_rows": 6003,
-        "test_runs": 23,
-        "test_issue_start": "2026-11-19T14:19:57+00:00",
-        "test_issue_end": "2026-11-29T04:20:27+00:00"
+        "train_rows": 43590,
+        "train_runs": 194,
+        "test_rows": 6336,
+        "test_runs": 24,
+        "test_issue_start": "2026-11-23T04:28:35+00:00",
+        "test_issue_end": "2026-12-02T04:23:55+00:00"
       },
       {
-        "n": 2783,
+        "n": 3453,
         "champion": {
-          "n": 2783,
-          "mae_eur_mwh": 56.729,
-          "rmse_eur_mwh": 74.507,
-          "median_ae_eur_mwh": 41.457,
-          "bias_eur_mwh": 11.796
+          "n": 3453,
+          "mae_eur_mwh": 61.914,
+          "rmse_eur_mwh": 87.86,
+          "median_ae_eur_mwh": 40.475,
+          "bias_eur_mwh": -41.781
         },
         "challenger": {
-          "n": 2783,
-          "mae_eur_mwh": 106.492,
-          "rmse_eur_mwh": 127.943,
-          "median_ae_eur_mwh": 88.898,
-          "bias_eur_mwh": 103.845
+          "n": 3453,
+          "mae_eur_mwh": 60.557,
+          "rmse_eur_mwh": 87.368,
+          "median_ae_eur_mwh": 34.506,
+          "bias_eur_mwh": -35.673
         },
-        "mae_skill_pct": -87.72,
+        "mae_skill_pct": 2.19,
         "fold": 5,
-        "train_rows": 46940,
-        "train_runs": 208,
-        "test_rows": 2783,
-        "test_runs": 23,
-        "test_issue_start": "2026-11-29T11:49:23+00:00",
-        "test_issue_end": "2026-12-09T04:23:22+00:00"
+        "train_rows": 48911,
+        "train_runs": 217,
+        "test_rows": 3453,
+        "test_runs": 24,
+        "test_issue_start": "2026-12-02T14:22:51+00:00",
+        "test_issue_end": "2026-12-13T14:22:32+00:00"
       }
     ],
     "overall": {
-      "n": 27549,
+      "n": 29340,
       "champion": {
-        "n": 27549,
-        "mae_eur_mwh": 60.86,
-        "rmse_eur_mwh": 87.074,
-        "median_ae_eur_mwh": 37.346,
-        "bias_eur_mwh": -7.383
+        "n": 29340,
+        "mae_eur_mwh": 62.204,
+        "rmse_eur_mwh": 88.234,
+        "median_ae_eur_mwh": 39.523,
+        "bias_eur_mwh": -11.013
       },
       "challenger": {
-        "n": 27549,
-        "mae_eur_mwh": 65.398,
-        "rmse_eur_mwh": 94.804,
-        "median_ae_eur_mwh": 40.581,
-        "bias_eur_mwh": 4.978
+        "n": 29340,
+        "mae_eur_mwh": 58.641,
+        "rmse_eur_mwh": 85.797,
+        "median_ae_eur_mwh": 36.437,
+        "bias_eur_mwh": -8.348
       },
-      "mae_skill_pct": -7.46
+      "mae_skill_pct": 5.73
     },
     "by_horizon": {
       "1": {
-        "n": 1370,
+        "n": 1441,
         "champion": {
-          "n": 1370,
-          "mae_eur_mwh": 39.328,
-          "rmse_eur_mwh": 63.869,
-          "median_ae_eur_mwh": 21.072,
-          "bias_eur_mwh": -15.711
+          "n": 1441,
+          "mae_eur_mwh": 39.438,
+          "rmse_eur_mwh": 63.271,
+          "median_ae_eur_mwh": 21.773,
+          "bias_eur_mwh": -16.298
         },
         "challenger": {
-          "n": 1370,
-          "mae_eur_mwh": 56.123,
-          "rmse_eur_mwh": 81.937,
-          "median_ae_eur_mwh": 35.181,
-          "bias_eur_mwh": 12.8
+          "n": 1441,
+          "mae_eur_mwh": 53.222,
+          "rmse_eur_mwh": 76.837,
+          "median_ae_eur_mwh": 34.993,
+          "bias_eur_mwh": -5.123
         },
-        "mae_skill_pct": -42.7
+        "mae_skill_pct": -34.95
       },
       "2": {
-        "n": 2741,
+        "n": 2885,
         "champion": {
-          "n": 2741,
-          "mae_eur_mwh": 51.349,
-          "rmse_eur_mwh": 74.9,
-          "median_ae_eur_mwh": 30.361,
-          "bias_eur_mwh": -4.473
+          "n": 2885,
+          "mae_eur_mwh": 52.675,
+          "rmse_eur_mwh": 75.806,
+          "median_ae_eur_mwh": 32.637,
+          "bias_eur_mwh": -5.075
         },
         "challenger": {
-          "n": 2741,
-          "mae_eur_mwh": 57.502,
-          "rmse_eur_mwh": 84.338,
-          "median_ae_eur_mwh": 35.308,
-          "bias_eur_mwh": 14.417
+          "n": 2885,
+          "mae_eur_mwh": 53.557,
+          "rmse_eur_mwh": 77.675,
+          "median_ae_eur_mwh": 34.304,
+          "bias_eur_mwh": -4.049
         },
-        "mae_skill_pct": -11.98
+        "mae_skill_pct": -1.67
       },
       "3": {
+        "n": 2836,
+        "champion": {
+          "n": 2836,
+          "mae_eur_mwh": 54.781,
+          "rmse_eur_mwh": 80.417,
+          "median_ae_eur_mwh": 31.94,
+          "bias_eur_mwh": -7.164
+        },
+        "challenger": {
+          "n": 2836,
+          "mae_eur_mwh": 55.045,
+          "rmse_eur_mwh": 80.702,
+          "median_ae_eur_mwh": 32.91,
+          "bias_eur_mwh": -4.801
+        },
+        "mae_skill_pct": -0.48
+      },
+      "4": {
+        "n": 2788,
+        "champion": {
+          "n": 2788,
+          "mae_eur_mwh": 60.809,
+          "rmse_eur_mwh": 86.926,
+          "median_ae_eur_mwh": 36.386,
+          "bias_eur_mwh": -9.924
+        },
+        "challenger": {
+          "n": 2788,
+          "mae_eur_mwh": 55.735,
+          "rmse_eur_mwh": 82.278,
+          "median_ae_eur_mwh": 32.766,
+          "bias_eur_mwh": -5.804
+        },
+        "mae_skill_pct": 8.34
+      },
+      "5": {
+        "n": 2740,
+        "champion": {
+          "n": 2740,
+          "mae_eur_mwh": 65.097,
+          "rmse_eur_mwh": 91.002,
+          "median_ae_eur_mwh": 44.587,
+          "bias_eur_mwh": -11.129
+        },
+        "challenger": {
+          "n": 2740,
+          "mae_eur_mwh": 50.951,
+          "rmse_eur_mwh": 77.432,
+          "median_ae_eur_mwh": 29.888,
+          "bias_eur_mwh": -7.595
+        },
+        "mae_skill_pct": 21.73
+      },
+      "6": {
         "n": 2692,
         "champion": {
           "n": 2692,
-          "mae_eur_mwh": 54.239,
-          "rmse_eur_mwh": 80.005,
-          "median_ae_eur_mwh": 30.611,
-          "bias_eur_mwh": -5.747
+          "mae_eur_mwh": 66.437,
+          "rmse_eur_mwh": 92.024,
+          "median_ae_eur_mwh": 46.56,
+          "bias_eur_mwh": -11.516
         },
         "challenger": {
           "n": 2692,
-          "mae_eur_mwh": 61.115,
-          "rmse_eur_mwh": 90.139,
-          "median_ae_eur_mwh": 34.377,
-          "bias_eur_mwh": 12.532
+          "mae_eur_mwh": 52.9,
+          "rmse_eur_mwh": 79.529,
+          "median_ae_eur_mwh": 31.865,
+          "bias_eur_mwh": -8.704
         },
-        "mae_skill_pct": -12.68
+        "mae_skill_pct": 20.38
       },
-      "4": {
+      "7": {
         "n": 2644,
         "champion": {
           "n": 2644,
-          "mae_eur_mwh": 59.64,
-          "rmse_eur_mwh": 86.29,
-          "median_ae_eur_mwh": 35.395,
-          "bias_eur_mwh": -8.485
+          "mae_eur_mwh": 65.526,
+          "rmse_eur_mwh": 92.117,
+          "median_ae_eur_mwh": 45.668,
+          "bias_eur_mwh": -11.159
         },
         "challenger": {
           "n": 2644,
-          "mae_eur_mwh": 62.524,
-          "rmse_eur_mwh": 91.765,
-          "median_ae_eur_mwh": 36.254,
-          "bias_eur_mwh": 8.503
+          "mae_eur_mwh": 57.964,
+          "rmse_eur_mwh": 85.645,
+          "median_ae_eur_mwh": 35.81,
+          "bias_eur_mwh": -7.54
         },
-        "mae_skill_pct": -4.84
-      },
-      "5": {
-        "n": 2596,
-        "champion": {
-          "n": 2596,
-          "mae_eur_mwh": 64.052,
-          "rmse_eur_mwh": 90.308,
-          "median_ae_eur_mwh": 41.263,
-          "bias_eur_mwh": -8.272
-        },
-        "challenger": {
-          "n": 2596,
-          "mae_eur_mwh": 58.126,
-          "rmse_eur_mwh": 86.644,
-          "median_ae_eur_mwh": 34.529,
-          "bias_eur_mwh": 3.762
-        },
-        "mae_skill_pct": 9.25
-      },
-      "6": {
-        "n": 2548,
-        "champion": {
-          "n": 2548,
-          "mae_eur_mwh": 65.351,
-          "rmse_eur_mwh": 91.814,
-          "median_ae_eur_mwh": 43.336,
-          "bias_eur_mwh": -7.202
-        },
-        "challenger": {
-          "n": 2548,
-          "mae_eur_mwh": 58.704,
-          "rmse_eur_mwh": 87.205,
-          "median_ae_eur_mwh": 36.794,
-          "bias_eur_mwh": 1.599
-        },
-        "mae_skill_pct": 10.17
-      },
-      "7": {
-        "n": 2477,
-        "champion": {
-          "n": 2477,
-          "mae_eur_mwh": 63.227,
-          "rmse_eur_mwh": 89.85,
-          "median_ae_eur_mwh": 41.664,
-          "bias_eur_mwh": -5.598
-        },
-        "challenger": {
-          "n": 2477,
-          "mae_eur_mwh": 63.178,
-          "rmse_eur_mwh": 92.203,
-          "median_ae_eur_mwh": 42.579,
-          "bias_eur_mwh": 2.321
-        },
-        "mae_skill_pct": 0.08
+        "mae_skill_pct": 11.54
       },
       "8": {
-        "n": 2428,
+        "n": 2595,
         "champion": {
-          "n": 2428,
-          "mae_eur_mwh": 63.033,
-          "rmse_eur_mwh": 88.243,
-          "median_ae_eur_mwh": 41.37,
-          "bias_eur_mwh": -4.767
+          "n": 2595,
+          "mae_eur_mwh": 65.219,
+          "rmse_eur_mwh": 90.31,
+          "median_ae_eur_mwh": 45.615,
+          "bias_eur_mwh": -10.923
         },
         "challenger": {
-          "n": 2428,
-          "mae_eur_mwh": 70.897,
-          "rmse_eur_mwh": 100.359,
-          "median_ae_eur_mwh": 49.129,
-          "bias_eur_mwh": 6.128
+          "n": 2595,
+          "mae_eur_mwh": 59.317,
+          "rmse_eur_mwh": 87.659,
+          "median_ae_eur_mwh": 35.458,
+          "bias_eur_mwh": -7.251
         },
-        "mae_skill_pct": -12.48
+        "mae_skill_pct": 9.05
       },
       "9": {
-        "n": 2380,
+        "n": 2546,
         "champion": {
-          "n": 2380,
-          "mae_eur_mwh": 62.479,
-          "rmse_eur_mwh": 88.58,
-          "median_ae_eur_mwh": 40.198,
-          "bias_eur_mwh": -4.5
+          "n": 2546,
+          "mae_eur_mwh": 64.418,
+          "rmse_eur_mwh": 90.624,
+          "median_ae_eur_mwh": 43.536,
+          "bias_eur_mwh": -10.503
         },
         "challenger": {
-          "n": 2380,
-          "mae_eur_mwh": 75.617,
-          "rmse_eur_mwh": 106.509,
-          "median_ae_eur_mwh": 50.392,
-          "bias_eur_mwh": 6.31
+          "n": 2546,
+          "mae_eur_mwh": 63.883,
+          "rmse_eur_mwh": 92.382,
+          "median_ae_eur_mwh": 38.967,
+          "bias_eur_mwh": -7.254
         },
-        "mae_skill_pct": -21.03
+        "mae_skill_pct": 0.83
       },
       "10": {
-        "n": 2331,
+        "n": 2498,
         "champion": {
-          "n": 2331,
-          "mae_eur_mwh": 66.492,
-          "rmse_eur_mwh": 92.567,
-          "median_ae_eur_mwh": 44.837,
-          "bias_eur_mwh": -10.189
+          "n": 2498,
+          "mae_eur_mwh": 68.174,
+          "rmse_eur_mwh": 94.283,
+          "median_ae_eur_mwh": 47.218,
+          "bias_eur_mwh": -15.567
         },
         "challenger": {
-          "n": 2331,
-          "mae_eur_mwh": 77.333,
-          "rmse_eur_mwh": 107.887,
-          "median_ae_eur_mwh": 51.151,
-          "bias_eur_mwh": 0.32
+          "n": 2498,
+          "mae_eur_mwh": 68.508,
+          "rmse_eur_mwh": 97.109,
+          "median_ae_eur_mwh": 46.026,
+          "bias_eur_mwh": -13.728
         },
-        "mae_skill_pct": -16.3
+        "mae_skill_pct": -0.49
       },
       "11": {
-        "n": 2236,
+        "n": 2450,
         "champion": {
-          "n": 2236,
-          "mae_eur_mwh": 69.162,
-          "rmse_eur_mwh": 95.774,
-          "median_ae_eur_mwh": 46.116,
-          "bias_eur_mwh": -12.162
+          "n": 2450,
+          "mae_eur_mwh": 70.471,
+          "rmse_eur_mwh": 97.439,
+          "median_ae_eur_mwh": 48.076,
+          "bias_eur_mwh": -16.886
         },
         "challenger": {
-          "n": 2236,
-          "mae_eur_mwh": 74.412,
-          "rmse_eur_mwh": 105.076,
-          "median_ae_eur_mwh": 45.642,
-          "bias_eur_mwh": -7.101
+          "n": 2450,
+          "mae_eur_mwh": 69.526,
+          "rmse_eur_mwh": 98.067,
+          "median_ae_eur_mwh": 44.966,
+          "bias_eur_mwh": -16.53
         },
-        "mae_skill_pct": -7.59
+        "mae_skill_pct": 1.34
       },
       "12": {
-        "n": 1106,
+        "n": 1225,
         "champion": {
-          "n": 1106,
-          "mae_eur_mwh": 70.081,
-          "rmse_eur_mwh": 96.394,
-          "median_ae_eur_mwh": 46.189,
-          "bias_eur_mwh": -4.318
+          "n": 1225,
+          "mae_eur_mwh": 69.155,
+          "rmse_eur_mwh": 95.612,
+          "median_ae_eur_mwh": 45.375,
+          "bias_eur_mwh": -8.699
         },
         "challenger": {
-          "n": 1106,
-          "mae_eur_mwh": 73.774,
-          "rmse_eur_mwh": 102.314,
-          "median_ae_eur_mwh": 48.417,
-          "bias_eur_mwh": -9.489
+          "n": 1225,
+          "mae_eur_mwh": 68.977,
+          "rmse_eur_mwh": 95.12,
+          "median_ae_eur_mwh": 48.753,
+          "bias_eur_mwh": -16.184
         },
-        "mae_skill_pct": -5.27
+        "mae_skill_pct": 0.26
       }
     },
     "by_slot": {
       "afternoon": {
-        "n": 13943,
+        "n": 14803,
         "champion": {
-          "n": 13943,
-          "mae_eur_mwh": 65.489,
-          "rmse_eur_mwh": 90.384,
-          "median_ae_eur_mwh": 44.573,
-          "bias_eur_mwh": 2.728
+          "n": 14803,
+          "mae_eur_mwh": 66.637,
+          "rmse_eur_mwh": 91.293,
+          "median_ae_eur_mwh": 46.866,
+          "bias_eur_mwh": -0.772
         },
         "challenger": {
-          "n": 13943,
-          "mae_eur_mwh": 66.759,
-          "rmse_eur_mwh": 95.573,
-          "median_ae_eur_mwh": 43.286,
-          "bias_eur_mwh": 7.113
+          "n": 14803,
+          "mae_eur_mwh": 58.951,
+          "rmse_eur_mwh": 85.683,
+          "median_ae_eur_mwh": 37.234,
+          "bias_eur_mwh": -6.872
         },
-        "mae_skill_pct": -1.94
+        "mae_skill_pct": 11.53
       },
       "morning": {
-        "n": 13606,
+        "n": 14537,
         "champion": {
-          "n": 13606,
-          "mae_eur_mwh": 56.117,
-          "rmse_eur_mwh": 83.546,
-          "median_ae_eur_mwh": 30.885,
-          "bias_eur_mwh": -17.744
+          "n": 14537,
+          "mae_eur_mwh": 57.691,
+          "rmse_eur_mwh": 85.005,
+          "median_ae_eur_mwh": 33.129,
+          "bias_eur_mwh": -21.44
         },
         "challenger": {
-          "n": 13606,
-          "mae_eur_mwh": 64.004,
-          "rmse_eur_mwh": 94.009,
-          "median_ae_eur_mwh": 37.898,
-          "bias_eur_mwh": 2.789
+          "n": 14537,
+          "mae_eur_mwh": 58.324,
+          "rmse_eur_mwh": 85.914,
+          "median_ae_eur_mwh": 35.551,
+          "bias_eur_mwh": -9.852
         },
-        "mae_skill_pct": -14.05
+        "mae_skill_pct": -1.1
       }
     }
   },
