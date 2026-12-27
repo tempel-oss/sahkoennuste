@@ -49,6 +49,8 @@ jobs:
         env:
           MATCHED_CACHE: ${{ steps.history.outputs.cache-matched-key }}
           PYTHONUNBUFFERED: "1"
+          COMPARE_PURGE: "1"
+          AUDIT_EXPORT_DIR: ${{ runner.temp }}/challenger-audit
         run: |
           python research/train_cloud_research.py > "$RUNNER_TEMP/challenger-summary.log"
           cat "$RUNNER_TEMP/challenger-summary.log"
@@ -85,3 +87,13 @@ jobs:
           with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as out:
               out.write("\n".join(lines) + "\n")
           PY
+
+      - name: Upload diagnostic matrices
+        uses: actions/upload-artifact@v4
+        with:
+          name: challenger-diagnostic-matrices
+          path: |
+            ${{ runner.temp }}/challenger-audit/
+            ${{ runner.temp }}/challenger-summary.log
+          retention-days: 7
+          if-no-files-found: error
